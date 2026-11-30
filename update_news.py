@@ -1,4 +1,4 @@
-import os
+ import os
 import json
 import time
 import datetime
@@ -23,12 +23,6 @@ RSS_URLS = [
     "https://www.mk.co.kr/rss/50200011/",
 ]
 
-MODELS_TO_TRY = [
-    "gemini-3.8-flash",
-    "gemini-2.5-flash",
-    "gemini-flash-latest",
-]
-
 def fetch_articles():
     articles = []
     for url in RSS_URLS:
@@ -41,8 +35,20 @@ def fetch_articles():
                 articles.append(f"- 제목: {title}\n  내용요약: {summary[:200]}\n  링크: {link}")
     return "\n".join(articles)
 
+def get_available_flash_models(client):
+    models = ["gemini-3.8-flash"]
+    try:
+        for m in client.models.list():
+            name = m.name.replace("models/", "")
+            if "flash" in name and name not in models:
+                models.append(name)
+    except Exception:
+        pass
+    return models
+
 def generate_briefing(raw_news):
     client = genai.Client(api_key=GEMINI_API_KEY)
+    models_to_try = get_available_flash_models(client)
 
     prompt = f"""
 너는 경제를 이제 막 배우기 시작한 대학생에게 매일 아침 시사경제와 투자 기초를 알려주는 친절하고 유능한 멘토야.
@@ -69,8 +75,8 @@ def generate_briefing(raw_news):
 }}
 """
     last_err = None
-    for model_name in MODELS_TO_TRY:
-        for attempt in range(3):
+    for model_name in models_to_try:
+        for attempt in range(5):
             try:
                 response = client.models.generate_content(
                     model=model_name,
@@ -83,7 +89,7 @@ def generate_briefing(raw_news):
                 return json.loads(response.text)
             except errors.ServerError as e:
                 last_err = e
-                time.sleep(3 * (attempt + 1))
+                time.sleep(10 * (attempt + 1))
             except errors.ClientError as e:
                 last_err = e
                 break
@@ -147,7 +153,3 @@ if __name__ == "__main__":
     today_str, headline = save_data(briefing)
     send_email(today_str, headline, briefing["items"])
     print("업데이트 및 이메일 발송 완료!")
-
-
-
-    
