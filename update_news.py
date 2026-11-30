@@ -14,11 +14,11 @@ EMAIL_APP_PASSWORD = os.environ["EMAIL_APP_PASSWORD"]
 EMAIL_RECEIVER = os.environ["EMAIL_RECEIVER"]
 SITE_URL = os.environ.get("SITE_URL", "https://jugnseung0.github.io/morning-economy/")
 
+# 구글 뉴스 실시간 한국 경제/증시 섹션 RSS (항상 최신 기사만 옴)
 RSS_URLS = [
-    "https://www.hankyung.com/feed/economy",
-    "https://www.hankyung.com/feed/finance",
-    "https://www.mk.co.kr/rss/30100041/",
-    "https://www.mk.co.kr/rss/50200011/",
+    "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ko&gl=KR&ceid=KR:ko",
+    "https://news.google.com/rss/search?q=%EA%B2%BD%EC%A0%9C+OR+%EA%B8%88%EB%A6%AC+OR+%ED%99%98%EC%9C%A8+when:1d&hl=ko&gl=KR&ceid=KR:ko",
+    "https://news.google.com/rss/search?q=%EC%A3%BC%EC%8B%9D+OR+ETF+OR+%EC%A6%9D%EC%8B%9C+when:1d&hl=ko&gl=KR&ceid=KR:ko",
 ]
 
 SKIP_KEYWORDS = (
@@ -34,18 +34,27 @@ SKIP_KEYWORDS = (
 )
 
 
+def get_today_kst():
+    kst = datetime.timezone(datetime.timedelta(hours=9))
+    return datetime.datetime.now(kst).strftime("%Y-%m-%d")
+
+
 def fetch_articles():
     items = []
+    seen_titles = set()
     for url in RSS_URLS:
         try:
             feed = feedparser.parse(url)
-            for entry in feed.entries[:6]:
+            for entry in feed.entries[:8]:
                 title = entry.get("title", "").strip()
+                published = entry.get("published", "").strip()
                 summary = re.sub(r"<[^>]+>", "", entry.get("summary", "")).strip()
                 link = entry.get("link", "").strip()
-                if title:
+                if title and title not in seen_titles:
+                    seen_titles.add(title)
                     items.append({
                         "title": title,
+                        "published": published,
                         "summary": summary[:180],
                         "link": link,
                     })
@@ -59,7 +68,7 @@ def format_articles_text(items):
     for idx, item in enumerate(items[:24], 1):
         lines.append(
             f"{idx}. 제목: {item['title']} | "
-            f"요약: {item['summary']} | "
+            f"발행일: {item['published']} | "
             f"링크: {item['link']}"
         )
     return "\n".join(lines)
@@ -76,12 +85,7 @@ def get_text_models(client):
     except Exception as e:
         print(f"모델 목록 조회 실패: {e}")
 
-    defaults = [
-        "llama-3.1-8b-instant",
-        "llama-3.3-70b-versatile",
-        "gemma2-9b-it",
-    ]
-    for d in defaults:
+    for d in ["llama-3.3-70b-versatile", "llama-3.1-8b-instant"]:
         if d not in models:
             models.append(d)
     return models
@@ -106,11 +110,11 @@ def extract_json_object(text):
     return None
 
 
-def build_fallback_briefing(raw_items):
+def build_fallback_briefing(raw_items, today_str):
     picked = raw_items[:4] if raw_items else []
     while len(picked) < 4:
         picked.append({
-            "title": "주요 경제 뉴스 점검",
+            "title": f"{today_str} 주요 경제 뉴스 점검",
             "summary": "오늘 주요 경제 지표를 확인해 보세요.",
             "link": SITE_URL,
         })
@@ -123,7 +127,7 @@ def build_fallback_briefing(raw_items):
             "title": art["title"],
             "summary": art["summary"] or art["title"],
             "term_title": "시장 변동성",
-            "term_desc": "자산 가격이나 금리·환율이 짧은 기간에 오르내리는 정도를 뜻해요. 파도가 높을수록 배의 흔들림이 커지는 것처럼 시장도 큰 폭으로 움직일 수 있어요.",
+            "term_desc": "자산 가격이나 금리·환율이 짧은 기간에 오르내리는 정도를 뜻해요.",
             "invest_point": "단기 등락에 일희일비하기보다 분할 매수와 본인의 투자 목표를 먼저 점검해 보세요.",
             "source_url": art["link"] or SITE_URL,
         })
@@ -134,23 +138,23 @@ def build_fallback_briefing(raw_items):
     }
 
 
-def generate_briefing(raw_items):
+def generate_briefing(raw_items, today_str):
     if not raw_items:
-        return build_fallback_briefing(raw_items)
+        return build_fallback_briefing(raw_items, today_str)
 
     client = Groq(api_key=GROQ_API_KEY)
     models = get_text_models(client)
     news_text = format_articles_text(raw_items)
 
     prompt = (
+        f"오늘은 {today_str}이야. 절대 2024년이나 과거 연도를 쓰지 말고 반드시 오늘({today_str}) 수집된 아래 실시간 기사 내용만 바탕으로 요약해.\n"
         "너는 대학생에게 매일 아침 시사경제와 투자 기초를 알려주는 멘토야. "
-        "아래 기사 목록에서 핵심 이슈 4가지를 골라(거시경제 2개, 투자/산업 2개) "
-        "순수 JSON 형식으로만 답해줘.\n\n"
-        "[기사 목록]\n"
+        "아래 기사 목록에서 핵심 이슈 4가지를 골라(거시경제 2개, 투자/산업 2개) 순수 JSON 형식으로만 답해줘.\n\n"
+        "[오늘 수집된 기사 목록]\n"
         f"{news_text}\n\n"
         "[출력 JSON 형식]\n"
         "{\n"
-        '  "headline": "오늘 경제를 관통하는 한 줄 요약",\n'
+        '  "headline": "오늘 경제를 관통하는 한 줄 요약 (연도 표기 금지)",\n'
         '  "items": [\n'
         "    {\n"
         '      "category": "거시경제",\n'
@@ -170,7 +174,7 @@ def generate_briefing(raw_items):
             resp = client.chat.completions.create(
                 model=model_name,
                 messages=[{"role": "user", "content": prompt}],
-                temperature=0.3,
+                temperature=0.2,
             )
             content = resp.choices[0].message.content or ""
             parsed = extract_json_object(content)
@@ -181,13 +185,10 @@ def generate_briefing(raw_items):
             print(f"모델 시도 실패 ({model_name}): {e}")
             continue
 
-    print("모든 AI 모델 호출 실패 -> 기본 요약으로 대체합니다.")
-    return build_fallback_briefing(raw_items)
+    return build_fallback_briefing(raw_items, today_str)
 
 
-def save_data(briefing_data):
-    kst = datetime.timezone(datetime.timedelta(hours=9))
-    today_str = datetime.datetime.now(kst).strftime("%Y-%m-%d")
+def save_data(briefing_data, today_str):
     headline = str(briefing_data.get("headline", "오늘의 경제 브리핑")).strip()
     items = briefing_data.get("items", [])
 
@@ -209,7 +210,7 @@ def save_data(briefing_data):
     with open(data_file, "w", encoding="utf-8") as f:
         json.dump(history, f, ensure_ascii=False, indent=2)
 
-    return today_str, headline, items
+    return headline, items
 
 
 def send_email(today_str, headline, items):
@@ -244,8 +245,9 @@ def send_email(today_str, headline, items):
 
 
 if __name__ == "__main__":
+    today_str = get_today_kst()
     raw_items = fetch_articles()
-    briefing = generate_briefing(raw_items)
-    today_str, headline, items = save_data(briefing)
+    briefing = generate_briefing(raw_items, today_str)
+    headline, items = save_data(briefing, today_str)
     send_email(today_str, headline, items)
     print("업데이트 및 이메일 발송 완료!")
