@@ -1,5 +1,6 @@
 import os
 import json
+import time
 import datetime
 import smtplib
 from email.mime.text import MIMEText
@@ -7,6 +8,7 @@ from email.mime.multipart import MIMEMultipart
 import feedparser
 from google import genai
 from google.genai import types
+from google.genai import errors
 
 GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
 EMAIL_SENDER = os.environ["EMAIL_SENDER"]
@@ -19,6 +21,12 @@ RSS_URLS = [
     "https://www.hankyung.com/feed/finance",
     "https://www.mk.co.kr/rss/30100041/",
     "https://www.mk.co.kr/rss/50200011/",
+]
+
+MODELS_TO_TRY = [
+    "gemini-3.8-flash",
+    "gemini-2.5-flash",
+    "gemini-flash-latest",
 ]
 
 def fetch_articles():
@@ -60,15 +68,26 @@ def generate_briefing(raw_news):
   ]
 }}
 """
-    response = client.models.generate_content(
-      model="gemini-3.8-flash",
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.4,
-        ),
-    )
-    return json.loads(response.text)
+    last_err = None
+    for model_name in MODELS_TO_TRY:
+        for attempt in range(3):
+            try:
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        temperature=0.4,
+                    ),
+                )
+                return json.loads(response.text)
+            except errors.ServerError as e:
+                last_err = e
+                time.sleep(3 * (attempt + 1))
+            except errors.ClientError as e:
+                last_err = e
+                break
+    raise last_err
 
 def save_data(briefing_data):
     kst = datetime.timezone(datetime.timedelta(hours=9))
@@ -128,3 +147,7 @@ if __name__ == "__main__":
     today_str, headline = save_data(briefing)
     send_email(today_str, headline, briefing["items"])
     print("업데이트 및 이메일 발송 완료!")
+
+
+
+    
