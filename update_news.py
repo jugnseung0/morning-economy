@@ -1,16 +1,13 @@
 import os
 import json
-import time
 import datetime
 import smtplib
 from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 import feedparser
-from google import genai
-from google.genai import types
-from google.genai import errors
+from groq import Groq
 
-GEMINI_API_KEY = os.environ["GEMINI_API_KEY"]
+GROQ_API_KEY = os.environ["GROQ_API_KEY"]
 EMAIL_SENDER = os.environ["EMAIL_SENDER"]
 EMAIL_APP_PASSWORD = os.environ["EMAIL_APP_PASSWORD"]
 EMAIL_RECEIVER = os.environ["EMAIL_RECEIVER"]
@@ -35,20 +32,8 @@ def fetch_articles():
                 articles.append(f"- 제목: {title}\n  내용요약: {summary[:200]}\n  링크: {link}")
     return "\n".join(articles)
 
-def get_available_flash_models(client):
-    models = ["gemini-3.8-flash"]
-    try:
-        for m in client.models.list():
-            name = m.name.replace("models/", "")
-            if "flash" in name and name not in models:
-                models.append(name)
-    except Exception:
-        pass
-    return models
-
 def generate_briefing(raw_news):
-    client = genai.Client(api_key=GEMINI_API_KEY)
-    models_to_try = get_available_flash_models(client)
+    client = Groq(api_key=GROQ_API_KEY)
 
     prompt = f"""
 너는 경제를 이제 막 배우기 시작한 대학생에게 매일 아침 시사경제와 투자 기초를 알려주는 친절하고 유능한 멘토야.
@@ -58,7 +43,7 @@ def generate_briefing(raw_news):
 [수집된 기사 목록]
 {raw_news}
 
-반드시 아래 JSON 형식으로만 응답해 줘. (마크다운 코드블록 없이 순수 JSON만 출력)
+반드시 아래 JSON 형식으로만 응답해 줘. (다른 설명 없이 순수 JSON만 출력)
 {{
   "headline": "오늘 경제를 관통하는 한 줄 핵심 요약",
   "items": [
@@ -74,26 +59,13 @@ def generate_briefing(raw_news):
   ]
 }}
 """
-    last_err = None
-    for model_name in models_to_try:
-        for attempt in range(5):
-            try:
-                response = client.models.generate_content(
-                    model=model_name,
-                    contents=prompt,
-                    config=types.GenerateContentConfig(
-                        response_mime_type="application/json",
-                        temperature=0.4,
-                    ),
-                )
-                return json.loads(response.text)
-            except errors.ServerError as e:
-                last_err = e
-                time.sleep(10 * (attempt + 1))
-            except errors.ClientError as e:
-                last_err = e
-                break
-    raise last_err
+    completion = client.chat.completions.create(
+        model="llama-3.3-70b-versatile",
+        messages=[{"role": "user", "content": prompt}],
+        response_format={"type": "json_object"},
+        temperature=0.4,
+    )
+    return json.loads(completion.choices[0].message.content)
 
 def save_data(briefing_data):
     kst = datetime.timezone(datetime.timedelta(hours=9))
