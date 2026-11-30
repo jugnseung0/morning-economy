@@ -32,8 +32,27 @@ def fetch_articles():
                 articles.append(f"- 제목: {title}\n  내용요약: {summary[:200]}\n  링크: {link}")
     return "\n".join(articles)
 
+def pick_groq_model(client):
+    preferred = [
+        "llama-3.3-70b-versatile",
+        "llama-3.1-8b-instant",
+        "gemma2-9b-it",
+    ]
+    try:
+        available = [m.id for m in client.models.list().data]
+        for p in preferred:
+            if p in available:
+                return p
+        for mid in available:
+            if "whisper" not in mid and "guard" not in mid:
+                return mid
+    except Exception:
+        pass
+    return "llama-3.1-8b-instant"
+
 def generate_briefing(raw_news):
     client = Groq(api_key=GROQ_API_KEY)
+    model_name = pick_groq_model(client)
 
     prompt = f"""
 너는 경제를 이제 막 배우기 시작한 대학생에게 매일 아침 시사경제와 투자 기초를 알려주는 친절하고 유능한 멘토야.
@@ -60,7 +79,7 @@ def generate_briefing(raw_news):
 }}
 """
     completion = client.chat.completions.create(
-        model="llama-3.3-70b-versatile",
+        model=model_name,
         messages=[{"role": "user", "content": prompt}],
         response_format={"type": "json_object"},
         temperature=0.4,
