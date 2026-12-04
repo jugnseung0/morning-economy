@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-05",
+    "headline": "글로벌 성장 회복 기대와 AI·암호화폐 불안이 시장을 양분한다",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "OECD, 2026년 세계 경제성장률 3.2%→내년 3.3% 회복 전망",
+        "summary": "OECD는 2026년 전 세계 경제성장률을 3.2%로 진단하고, 2027년에는 3.3%로 소폭 회복할 것으로 전망했다. 주요 선진국의 경기 회복과 신흥시장 수요 증가가 성장 동력으로 작용한다. 그러나 인플레이션 압력과 지정학적 리스크는 여전히 변동성을 키운다.",
+        "term_title": "실질 GDP 성장률",
+        "term_desc": "명목 GDP에서 물가 상승을 뺀 실제 경제 성장률이다. 물가가 오르면 명목 성장은 커 보여도 실질은 정체될 수 있다, 마치 체중계가 물만큼 무게를 더해 주는 것과 같다.",
+        "invest_point": "글로벌 성장 기대가 완화되면 선진국 주식과 원자재 수요가 둔화될 수 있다. 성장 둔화 리스크를 헤지하려면 방어형 섹터와 현금 비중을 늘리는 것이 유리하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE82LU5FX1NEdnNiMHgzU0w1TnVXR3c1VUw0LXpjSG9NQWZvczgwVTMzWUVNS09uSnVSV3ZhZFluU0tsa1NVREtISUswYng1LVM0Y1NhcXUyTnRXTFJWeXdCMWluZw?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "미 국채, 11월 고용 쇼크와 AI 불안에 강세",
+        "summary": "미국 11월 고용지표가 예상보다 급감하면서 채권시장이 급등했다. 동시에 AI 기술에 대한 규제와 보안 우려가 투자자들의 안전자산 선호를 강화했다. 결과적으로 미국 국채 가격이 상승하고 수익률이 하락했다.",
+        "term_title": "국채 수익률",
+        "term_desc": "채권을 보유했을 때 얻는 연간 이자 비율이다. 수익률이 낮아지면 채권 가격은 올라가며, 이는 마치 물가가 내려가면 물건 가격이 떨어지는 것과 비슷하다.",
+        "invest_point": "채권 수익률 하락은 주식·부동산 등 위험자산의 매력을 감소시킬 수 있다. 포트폴리오에 안전자산 비중을 늘리거나 금리 변동에 민감한 섹터를 재조정하는 것이 필요하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93RkUwYnpRYnNzUjJ5aHlaQkxpT0pqQ3VCWkRiRkJDMFlkeC1CX3BhSVA3Um5kWlZndGowcUdNNWlXb0ZjTU14M0ZxdUJOdF92YUpGYjhPRzJrVGhmUmk5S2dwZkNFckRXcEZ2WGo5SVDSAXRBVV95cUxQNjhFSGtwemM2azJIOE5oMjFtampodXZUeHl0UG40bXVaME1NaW9vYjZyOUdlWFBET1JNczFFOW45d3RkY2hjN1JQTlJJVUdjenpzR1lNZG41bFFCYTBGMHJsMm10cXFfUFpGbTFnY2lmcDd4Sg?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "AI 양자컴퓨팅 위협에 비트코인 5만 달러 붕괴",
+        "summary": "양자 컴퓨팅 기술이 암호화폐 보안에 미칠 위험이 커지면서 비트코인 가격이 5만 달러 이하로 급락했다. 이는 2년 4개월 만에 처음 보는 수준이다. 투자자들은 양자 저항 암호화 기술 도입 여부를 주시하고 있다.",
+        "term_title": "양자 저항 암호화",
+        "term_desc": "양자 컴퓨터가 기존 암호를 깨지 못하도록 설계된 암호화 방식이다. 마치 금고를 더 두꺼운 강철 판으로 보강하는 것과 같은 원리다.",
+        "invest_point": "양자 위협이 현실화되면 암호화폐 전반에 매도 압력이 확대될 수 있다. 포트폴리오에 비트코인 비중을 조절하고, 양자 저항 기술을 채택한 프로젝트를 선별하는 것이 위험 관리에 도움이 된다.",
+        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9GVlUwRGZVNkg5OHNydVVYYlJvcmJwbktXVGR0M0FKSklkV0t4TW1xT29MTlZSWGJVTlZoSG5kRmNiSDJBRklnYlhGbTJydWFteW1VR19hVGpWZXRNZktfWVlQdW9JZl9ncjM5amx6NTI5cE5W0gF0QVVfeXFMTVpabjMzVmZTRnJXVG82UE5uZjhEMVpfakUwMmM2clJkTGhHNHlUY1ZabHBNRlRCTFNmUmlSYkVJNHJwUFRkbURLYUlWVzQteWc0ZEVGSXUyWGZLUExaRG9Vc0Y0dWV4anJfWE9LTWQzWlBUZkE?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "엔비디아·오픈AI 겹악재, 나스닥 2% 이상 하락",
+        "summary": "엔비디아와 오픈AI 관련 부정적 소식이 겹치면서 나스닥 지수가 2% 이상 급락했다. 두 기업의 주가 하락이 AI 관련 주식 전반에 연쇄 반응을 일으켰다. 투자자들은 기술주 변동성 확대에 대비하고 있다.",
+        "term_title": "AI 주식 연쇄 반응",
+        "term_desc": "핵심 AI 기업의 실적·소식이 주변 AI 관련 주식에 파급 효과를 주는 현상이다. 마치 한 나무가 쓰러지면 주변 나뭇잎도 흔들리는 것과 같다.",
+        "invest_point": "AI 섹터의 급락은 포트폴리오 전체 변동성을 높인다. 섹터 내 분산 투자와 방어형 주식 비중 확대가 리스크 완화에 도움이 된다.",
+        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4wd2R5SThDSE5vNm9LMzJrbFZUY05FMmVKcnViUm5ELTg0SVB5NnBQaEJscmNTY1lnazZYZXBwWTFKZWlfREZjTU5XbWRkcmNqcWhacGtPNnd5WTM5eUVlTzd3SXMzUW5MZkVLNUJkY1R5ZGh30gF0QVVfeXFMUHk2N2RmM01UcXk1V0FhRXItdndDd1AxT0o0a0thelhTM3k3emtaRl9qVE5pWUptM3NzYzc5YXpEb01FTjhNREhuT1JGQklWQ1R1aW5lbzVqOGEzbVNHQWtacHBRVW9raHVyRVhrNlc4YU04SzY?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-04",
     "headline": "글로벌 금리 논쟁과 원·달러 약세, 반도체 수출 논란과 증권사 실적 급락이 오늘 시장을 뒤흔든다",
     "items": [
