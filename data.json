@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-04",
+    "headline": "글로벌 금리 논쟁과 원·달러 약세, 반도체 수출 논란과 증권사 실적 급락이 오늘 시장을 뒤흔든다",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "트럼프, 연준 의장과 통화… 금리 인하 촉구",
+        "summary": "전 미국 대통령이 연방준비제도 의장에게 금리를 낮추라고 공개적으로 요구했다. 높은 금리가 성장에 부담을 준다며 주장했으며, 이 발언은 뉴욕증시에서 혼조세를 일으켰다. 투자자들은 연준의 실제 정책 방향을 주시하고 있다.",
+        "term_title": "연준 금리",
+        "term_desc": "연방준비제도가 정하는 기준 금리로, 대출·예금 비용을 좌우한다. 경제 온도를 조절하는 온도조절기와 같은 역할을 한다.",
+        "invest_point": "금리 인하가 실현되면 채권 수익률이 떨어지고 주식이 상승할 가능성이 있다. 다만 인플레이션 지표를 함께 살펴보며 금리 인하 시점을 판단해야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9fbjV1U2lMNmVEd1NCSVNXZE5USlFSczZ5MzdBcmdTcnNrei1mX3RXNlpWaVBCUzBRbXc2ZVNpQnY5c0xlOWYzRkpyNUcwbGd6cUhkZTE2NnpwM00tSXc?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "원·달러 환율 1310원대 진입",
+        "summary": "원화가 달러당 1310원 수준으로 약세를 보이며 전일 대비 소폭 하락했다. 이는 미국 달러 강세와 자본 흐름 변화가 주요 원인이다. 환율 변동은 수입물가와 수출기업 실적에 직접적인 영향을 미친다.",
+        "term_title": "환율 변동성",
+        "term_desc": "두 통화 간 가격이 얼마나 빠르게 오르내리는지를 나타내는 지표다. 마치 흔들리는 저울처럼 작은 뉴스에도 크게 움직일 수 있다.",
+        "invest_point": "원화 약세는 수출기업에 유리하지만 수입물가 상승 압력을 만든다. 한국은행의 외환시장 개입 가능성을 함께 체크하라.",
+        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWldDWGV2NzdoYW44Ujc0N2U4V0JTMlA2elFaN1lJWUVmMDJ4b0tHV3pVaXdZVnB0ZFhpV1NGQ1pWRHpnNGdmR05fV1JaU092UTZWaUpualF6N2xWUlkzRkxWeFZVRVFYYWozWndEUkp4a2JobmRiUXBocG41d21YUE80X2RSUdIBmgFBVV95cUxPWGJyU3ZzaTUyZ2NxazFJZUFDdk8wdUN5aU5GWWhWeEdKZVFBVUp2VG1tMmp3OGJScFFsa3FrSElaY2N1NVdlQVVMRXZEd2tVUG5tM1I0V1NFWjNjRXpOOEo2aUpqd1VsaXMwQ1hFS3JsRGpuczVXVjAzeEtjcjRtZXhSSFJmTUdVRC16Q29nQUZCclQtaUtBVE9B"
+      },
+      {
+        "category": "투자·산업",
+        "title": "젠슨 황, 엔비디아 칩 중국 밀반입 인정",
+        "summary": "엔비디아 CEO가 일부 고성능 칩이 중국에 불법으로 유출된 사실을 공개 석상에서 인정했다. 이 소식에 엔비디아 주가가 급락했고, 반도체 수출 규제에 대한 우려가 커졌다. 관련 기업들의 공급망과 규제 리스크가 재조명되고 있다.",
+        "term_title": "수출 규제",
+        "term_desc": "특정 기술·제품을 해외로 보내는 것을 제한하는 정부 정책이다. 마치 중요한 물건을 출입국 심사대에서 검열받는 것과 같다.",
+        "invest_point": "규제가 강화되면 반도체 기업의 매출 성장에 제동이 걸릴 수 있다. 중국 의존도가 낮은 기업이나 대체 시장을 확보한 기업에 눈을 돌리라.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1oM0x6TVh0TWUwN1NWOWxBMFhMTVFZRkhWeWM0eE45NHVTY0VGWGZaS2Y2Q24yMnU5ZDM5Mk0tdTU2OXBMajJFc24yTmJRbVQ5WjFTMHE5SWZlTjg?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "증권사 3분기 순이익 60% 급감",
+        "summary": "주요 한국 증권사들이 3분기 순이익이 전년 대비 60% 감소했다고 발표했다. 주가 하락으로 거래 수수료와 자산운용 수익이 크게 줄어들었으며, 전체 이익이 약 3조 원 감소했다. 이는 증권업계 전반에 실적 압박을 가중시킨다.",
+        "term_title": "수수료 수익",
+        "term_desc": "증권사가 거래나 자산관리 서비스에 대해 받는 요금이다. 도로 통행료처럼 이용량이 줄면 수입도 감소한다.",
+        "invest_point": "수수료 수익이 감소하면 해당 증권사의 주가가 압박을 받을 수 있다. 비수수료 기반 사업(예: 핀테크·해외 투자) 비중이 높은 기업을 선별해 투자 기회를 모색하라.",
+        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5JVm0wME1Gd1NhMWpqMHpRYktjdV9vZ3ZkQ2V6NGNrWjZlZmFJeDNXcDlnNmlqOUNJaUhuRzYxamtvNXViaG5JV2VtUlJqUFdMdVFIMnlYMHdmbGc3NjFUTHc1dThzQWNZTjhaVnJnWkdKc3Zj0gF0QVVfeXFMT0JYSWdyLXBOT2QzMEFTY3VSNm0zeEJJbGlMb3RKTkJ0cExuSy03c09PWXljOUlMNTBHNUViYmpra0VBZXZieHUxNldfd25nVXhvR00xRTR0MkNOek1MTHJjOVB2Nnd6b2xZd0NQZERlRUUxTEs?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-03",
     "headline": "코스피, 상승 출발‥코스닥도 1% 가까이 상승 - MBC 뉴스",
     "items": [
