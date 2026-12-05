@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-06",
+    "headline": "연준 추가 긴축 우려와 나스닥 23시간 거래 개시가 글로벌 자산 배분을 재편하는 중",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "연준 추가 긴축 전망, 내년 3월까지 3차례 인상 관측",
+        "summary": "미국 연방준비제도가 물가 안정을 위해 내년 3월까지 기준금리를 3차례 더 올릴 것이라는 전망이 우세하다. 이는 글로벌 유동성 축소로 이어져 신흥국 증시와 채권 시장에 부담을 줄 수 있다. 국내 은행권도 금리 인상에 맞춰 수신 경쟁을 재점화하고 있다.",
+        "term_title": "긴축 통화정책 (Tightening Monetary Policy)",
+        "term_desc": "중앙은행이 시중의 돈(유동성)을 줄여서 물가 상승을 막는 정책이다. 마치 물이 차오르는 호수에 물을 빼내는 밸브를 조이는 것과 같다. 돈이 귀해지면 대출 이자가 오르고, 기업과 개인의 소비·투자 여력이 줄어든다.",
+        "invest_point": "금리 상승기에는 채권 가격이 하락하므로 채권 투자는 신중해야 하며, 현금성 자산 비중을 높이는 전략이 유리하다. 고금리 환경이 지속되면 성장주보다 배당주나 방어적 섹터가 상대적으로 강세를 보일 수 있다.",
+        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5fc3ZYbnJ4cGIza1F3RHkzX1M4a1N4WnFSOGdQWEF0SkY0Q0FMQUM4Z3RiYjlqYnRVZGo5R2VYUGc0S3IzOW9rT0FScE1vTE85WTR2TUh2NnFvOEZRTU9HaUgzRl9ZdmotaW9XOFJBZDlLZndV0gF0QVVfeXFMTnJaYldSZnhuRXp2UnNQVk5LLTJHS0lzRjExSjYzMVU3RG0ya21NSlIzZ1VidHBsMlQ1SmpKenlta0szN3lVM2k5bWpybFhxMVdwaXBhb1dxdXVuM09rYUl4WklHVGxpbFdkR1A4TTN1NmxpNVQ?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "트럼프 300% 관세 압박과 한국 수출 1조달러 달성",
+        "summary": "트럼프 대통령이 미국 내 공장 건설을 요구하며 300% 관세 부과를 시사하며 글로벌 공급망에 긴장을 조성하고 있다. 반면 한국은 소규모 개방경제의 강점을 살려 수출 1조달러라는 경이로운 성과를 달성했다. 관세 리스크와 수출 호조가 공존하는 복합적인 거시경제 환경이 형성되고 있다.",
+        "term_title": "보호무역주의 (Protectionism)",
+        "term_desc": "자국 산업을 보호하기 위해 외국산 제품에 높은 관세나 수입 제한을 두는 정책이다. 마치 자기 집 마당에 울타리를 치고 들어오는 손님을 제한하는 것과 같다. 이는 글로벌 무역량을 줄이고, 물가를 올리는 부작용을 낳을 수 있다.",
+        "invest_point": "미국발 관세 리스크는 수출 의존도가 높은 한국 기업들의 실적 변동성을 키울 수 있으므로, 내수 중심 기업이나 비관세 규제 대상이 아닌 섹터에 주목해야 한다. 환율 변동성이 커질 수 있어 외화 자산 배분을 고려할 시점이다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Nd1R3NFA3M0ZfOXh4S2V2a1RTckcwNmFCeHRqTmFpT3UzWW9SSXp4bHhXOGoyQ1hOTk1JWjdoRFUxVS04QjRpYlhQOGs2cXNJRVN1SlFPY0lJXzg?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "나스닥 하루 23시간 거래 개시, 한국 낮 시간대 접근성 확대",
+        "summary": "미국 나스닥 시장이 7일부터 하루 23시간 거래로 확대되어 한국 투자자도 낮 시간에 미국 주식을 사고팔 수 있게 된다. 이는 개인투자자의 접근성을 극대화하여 서학개미의 자금 유입을 촉진할 것으로 보인다. 증권사들은 수수료 경쟁 대신 거래 편의성 확보에 집중하고 있다.",
+        "term_title": "시장 유동성 (Market Liquidity)",
+        "term_desc": "자산을 현금으로 빠르게 바꾸기 쉬운 정도를 말한다. 마치 붐비는 시장과 한적한 골목길의 차이와 같다. 거래 시간이 길어지고 참여자가 늘면 유동성이 좋아져 가격 변동이 완화되고 매매가 쉬워진다.",
+        "invest_point": "거래 시간 확대는 단기적으로 미국 주식에 대한 개인 자금 유입을 늘려 지수 상승 압력으로 작용할 수 있다. 다만, 24시간에 가까운 거래는 변동성 확대와 과열을 유발할 수 있어 리스크 관리가 필수적이다.",
+        "source_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "양자컴퓨팅 공포에 비트코인 4만달러선 급락",
+        "summary": "양자컴퓨터 기술 발전이 기존 암호화 기술을 무력화할 수 있다는 우려(양자 공포)가 확산되며 비트코인이 한 달 만에 반토막 난 4만달러선까지 급락했다. 오픈AI와 앤트로픽 등 주요 AI 기업들도 인터넷 암호 약점을 발견하고 시스템 전환을 예고했다. 이는 디지털 자산 시장의 구조적 리스크를 드러냈다.",
+        "term_title": "암호화 기술 (Encryption)",
+        "term_desc": "데이터를 읽을 수 없는 형태로 변환해 보안을 지키는 기술이다. 마치 복잡한 자물쇠로 문을 잠그는 것과 같다. 양자컴퓨터는 이 자물쇠를 쉽게 풀 수 있는 만능 열쇠가 될 수 있어, 현재 보안 체계의 근본적 위협이 되고 있다.",
+        "invest_point": "기술적 패러다임 전환(양자컴퓨팅)은 기존 디지털 자산의 가치를 재평가하게 만드는 거대한 리스크 요인이다. 변동성이 극심한 시기에 분산 투자 원칙을 지키고, 기술적 돌파구(양자 내성 암호화 등)를 갖춘 기업에 관심을 가져야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBKOGFvRWFFakVRbkZ3WFRtbEFrOWNkS29qUjJpbWlpMzhwR1hRVTZPYzAwZWtUVWRqSUp2V1NvR3J1MDdENjFEZzM2RlBNYi01UUM5d2xTd2FSWEnSAWBBVV95cUxPRDJkbklTSm0wYURVV3Ywcjg5N2tkY3J5NFg2M0FxX2VSc0QxV0ZWT3U2bks0WW1EaDZmUlhkUGFMVDdJQ2swbFBTMUg4RGJMY3FYN2o5VEFzRmlJVUp1SGM?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "headline": "글로벌 성장 회복 기대와 AI·암호화폐 불안이 시장을 양분한다",
     "items": [
