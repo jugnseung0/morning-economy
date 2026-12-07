@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-08",
+    "headline": "글로벌 금리 상승과 주요 기업 합병 실패가 시장 변동성을 키우는 가운데, 한국은 무역 흑자로 견조함",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "10월 경상수지 503.6억 달러 흑자…역대 2위",
+        "summary": "한국은 10월에 500억 달러가 넘는 경상수지 흑자를 기록해 역대 최고 수준에 근접했다. 수출 호조와 수입 억제가 주요 원인이다. 이 흐름은 원화 안정과 외채 부담 완화에 긍정적 영향을 미친다.",
+        "term_title": "경상수지",
+        "term_desc": "한 나라가 외국과 거래하면서 벌어들이는 돈과 쓰는 돈의 차이를 말한다. 쉽게 말해 수출에서 번 돈이 수입에 쓴 돈보다 많을 때 흑자가 되는 것이다.",
+        "invest_point": "수출 중심 기업 주가가 상승세를 이어갈 가능성이 높다. 다만 지속적인 흑자는 통화 정책 긴축으로 이어질 수 있으니 금리 변동을 주시하라.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIamgwZEJSNldZdGpoREg1V3RBUFF6UW90T2N2RFB2REJsU2tCZXVpeEk5SXpSRWM1a1UyU2trX0pSaG9YQkh1ZkxEMkIxSmlubnhBUGxRRUpOdVE?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "경제학자 84% \"美연준 이번주 금리 인상\"…증시 불안 가중",
+        "summary": "대다수 경제학자들이 미국 중앙은행이 이번 주에 금리를 올릴 것으로 전망하면서 전 세계 시장에 불안이 확산되고 있다. 금리 인상은 차입 비용을 높여 기업 이익을 압박한다. 투자자들은 단기적인 매도 압력에 대비해야 한다.",
+        "term_title": "연준 금리 인상",
+        "term_desc": "연방준비제도가 기준 금리를 올리는 것을 의미한다. 마치 방 안의 온도를 올려서 과열을 막는 것처럼, 물가 상승을 억제하기 위해 금리를 높인다.",
+        "invest_point": "채권 수익률이 상승하고 주식 가치가 하락할 가능성이 크다. 방어적 섹터와 단기 채권 비중을 늘리는 것이 위험 관리에 도움이 된다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBKQlM1ZjQzT1VpY0JOdFI3bnhIRlp1bU5nbG84dUlYWjRhUDZ4ZDdhMlBvSjdCQkp3RlJXMlViSmxJa1duTlhpd1pydTAtQmVKc3g0dUVUM3JVZw?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "테슬라-스페이스X 합병 무산…4700조 '머스크 제국' 좌절",
+        "summary": "테슬라와 스페이스X의 합병이 최종적으로 무산돼 두 기업 모두 주가가 급락했다. 이번 합병은 수조 원 규모의 시너지 기대가 있었지만, 실패로 인해 기술주 전반에 부정적 심리가 퍼졌다. 투자자들은 고성장 기술주에 대한 신중함을 요구받고 있다.",
+        "term_title": "합병 무산",
+        "term_desc": "두 기업이 결합하려던 계획이 최종적으로 이루어지지 않은 상황을 말한다. 마치 결혼을 앞두고 있던 두 사람이 마지막 순간에 결혼식을 포기하는 것과 같다.",
+        "invest_point": "전기차와 우주항공 관련 주식이 변동성을 보일 것이며, 포트폴리오의 집중도를 낮추는 것이 안전하다. 대형 기술주 대신 다각화된 ETF를 고려해라.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZ3NMQTFqVUNiMTVISVlsX3NGUVl4NnBNVUtWeXFCRlF1MkZGWlhOQU1YNHI1NVo4MnVoMUlFejNwYjc2VmdER0tGbWR6SGgxb0NlWlNKaWhUQQ?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "중국 로봇 기업 줄도산… 최근 몇 년 새 29곳 무너졌다",
+        "summary": "중국 내 로봇 기업들이 연이어 파산하면서 산업 전반에 구조조정 물결이 일고 있다. 과잉 생산과 자금 조달 어려움이 주요 원인이다. 해당 섹터에 투자한 투자자들은 손실 위험에 직면하고 있다.",
+        "term_title": "기업 도산",
+        "term_desc": "회사가 빚을 갚지 못하고 영업을 멈추는 상황을 의미한다. 마치 연료가 떨어진 배가 정박하지 못하고 물에 가라앉는 것과 같다.",
+        "invest_point": "중국 로봇 주식 비중을 축소하고, 글로벌 자동화 선두 기업이나 대체 기술에 눈을 돌리는 것이 현명하다. 재무 건전성이 높은 기업을 선별해 투자하라.",
+        "source_url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMV80UGRXbzg2M2xLNnVDbng2MmRJdVNMUnYxY3Rwc1Bsb0d2enExT2R5MEVBVmhtTlhNWEQ1VlViclZzbEd3WWNNbzBqTTUwNExYbHhLQ3BMeUVmekQzYzdGTkNVOWdZUk5xMkRQbFhOekU1WEJGV05fbWRLaDZVU2hGcTA2aVJw?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "headline": "2026-12-07 주요 경제 뉴스 점검",
     "items": [
