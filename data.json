@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-09",
+    "headline": "글로벌 금리 흐름과 국내 성장, 그리고 기술·보안 투자 포인트가 오늘 시장을 주도한다",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "미 국채 금리 혼조·달러화 강세…연준 금리 결정에 촉각",
+        "summary": "미국 국채 수익률 오늘은 상승과 하락이 뒤섞이며 변동성을 보였다. 달러는 주요 통화 대비 강세를 유지하고 있다. 연방준비제도 금리 정책 발표가 임박해 시장 참여자들의 긴장이 고조되고 있다.",
+        "term_title": "채권 수익률 곡선",
+        "term_desc": "채권 수익률 곡선은 만기에 따라 채권의 이자율이 어떻게 달라지는지를 보여주는 그래프다. 곡선이 평평해지면 금리 인상이 예상되고, 가파라지면 경기 둔화 우려가 반영된다. 투자자는 이 변화를 통해 장단기 채권 포지션을 조정한다.",
+        "invest_point": "채권 가격 변동과 달러 강세는 해외채권 투자 매력도에 영향을 미친다. 금리 인상 가능성이 높아지면 단기채보다 장기채 위험이 커지니 포트폴리오 재조정이 필요하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtYUkwa0VxSUtOTWg2WC1Ub2pPRzAwbDVJdU81M3FiVC1abHppYkxsZ2lYU0F2M1hmSnJmaVc3cl83UHJ2THZ2Vm1jUEl4MlUtQm9XMF9kcjdqRVpE?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "한국 3분기 GDP 성장률 상향 조정",
+        "summary": "한국 경제는 3분기 실질 성장률이 기존 추정치보다 0.1%포인트 상승했다. 이는 내수 회복과 수출 호조가 복합적으로 작용한 결과다. 정책당국은 이를 바탕으로 경기 부양 정책을 지속할 방침이다.",
+        "term_title": "실질 GDP 성장률",
+        "term_desc": "실질 GDP 성장률은 물가 상승을 제외하고 경제가 얼마나 늘었는지를 나타낸다. 물가를 빼고 순수한 생산량 변화를 측정하므로 경기 흐름을 정확히 파악할 수 있다. 대학생이 이해하기 쉬운 비유로는 물이 끓는 온도(명목)와 실제 물 양(실질) 차이라고 보면 된다.",
+        "invest_point": "경기 회복세는 내수 소비재와 수출 연관 기업에 긍정적 영향을 줄 수 있다. 다만, 글로벌 금리 상승 압력이 지속되므로 환율 변동성을 주시해야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5qZENNWWRJcHJYM0h4TjFiTlFfblFVX1o4X2s3WnduLXRScnNGYVh5dDFrZ285R0NqRElPalppVS03MjJES2lUMWIxd2VKWmpzcGh5ZzBnMjdfbkdIYk5OcWZiX0liUzVvalZ0SUpxZUo?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "삼성전자, 미국 모덱서스 19조원에 전액 인수",
+        "summary": "삼성전자는 미국 반도체 장비 기업 모덱서스를 전액 인수해 반도체 공급망을 강화한다. 이번 거래는 약 19조원 규모로, 기술력 확보와 시장 확대를 목표로 한다. 인수 완료 후 양사는 협업을 통해 차세대 공정 개발에 박차를 가할 예정이다.",
+        "term_title": "반도체 장비 공급망",
+        "term_desc": "반도체 장비 공급망은 설계·제조·테스트까지 전 과정을 연결하는 장비와 부품들의 흐름을 말한다. 공급망이 견고하면 생산 차질이 적고, 기술 혁신 속도가 빨라진다. 마치 자동차 조립 라인에서 각 부품이 제때 도착해야 차가 완성되는 것과 같다.",
+        "invest_point": "반도체 장비 분야는 장기 성장 전망이 높아 관련 주식에 긍정적 신호다. 그러나 인수 비용이 크므로 단기 재무 부담을 고려해 투자 타이밍을 판단해야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBSM3JOMlJDcnZjb3E4RHNCZnFDWWZXM2tMTEFtU2s0dV91eUR3ODVJMmdMYWFvaEhmZElXX1NpSjZnZ004VlVhVEI1S1gxVXhqODhqSHNiU2FWQS1SQ3M3Q2dzUXhmMDFEYXk0eGFscDTSAXRBVV95cUxOdkVYTXI4WlhhNGltMXZOcG9wNDJxX210SnN0U0wyRjlFOU01MTZkT0s2MDQ4Si1qY1UtWjJtUHdIVTAzQU95TTBLUXgxeTllMFE5a3VCUnl6aHlDdDMxZXljbTYzOGNxZ2lVZTdyNHNoZWhxdw?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "뉴욕증시, 금리 결정 앞두고 사이버보안주 급등",
+        "summary": "미국 금리 정책 발표를 앞두고 사이버보안 기업들의 주가가 크게 올랐다. 투자자들은 경기 불확실성 속에서도 디지털 보안 수요가 지속될 것으로 기대한다. 해당 섹터는 최근 몇 주간 꾸준히 강세를 보이고 있다.",
+        "term_title": "사이버보안 수요",
+        "term_desc": "사이버보안 수요는 기업과 개인이 해킹·데이터 유출 위험을 방지하려는 필요성에서 비롯된다. 디지털 전환이 가속화될수록 보안 솔루션에 대한 지출이 늘어나며, 이는 매출 성장으로 이어진다. 쉽게 말해, 집에 잠금 장치를 설치하는 것과 같은 원리다.",
+        "invest_point": "보안 솔루션 기업은 매출 성장과 높은 마진을 기대할 수 있어 포트폴리오 방어적 역할을 한다. 금리 변동성에도 불구하고 방어주 특성으로 투자 매력도가 유지된다.",
+        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8gTnU3T01kckliYzhJLVFkUFNCNVFqR0NvaUYycmNMb25nbUE2VEN4OHBCOGpFMEpHVDF3bFpKZjEwZzhINVBYUHZGaVFPeWhlTU9wRVJxMl8tMXRSM2t2Vml2eERkeVNWT2xhVHdpT2h6WndL0gF0QVVfeXFMTlgxbHpETWVZOWUyS1g3S1h4Zi1pS3pDRnFla0VMbFZkc2Y2Vi13YTlGTUYyaGpyampZaE9Fako3TEQyckl0cXRQblU2aFcwNy1UT25IakZLSll6X1B3clZMLXBzTV80TnNrNC0zNkphQzVvX1c?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "headline": "글로벌 금리 상승과 주요 기업 합병 실패가 시장 변동성을 키우는 가운데, 한국은 무역 흑자로 견조함",
     "items": [
