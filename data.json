@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-11",
+    "headline": "연준의 추가 금리 인상과 AI 산업 자금난 우려가 겹치며 글로벌 증시가 급락하는 긴축 공포의 날",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "연준, 기준금리 0.25%p 인상하며 내년 추가 인상 시사",
+        "summary": "미국 연방준비제도가 기준금리를 0.25%p 인상하며 통화 긴축 기조를 강화했다. 연준은 내년에도 최소 두 차례 더 금리를 올릴 것이라고 예고했다. 이는 인플레이션 억제 의지가 여전히 강하다는 신호로 해석된다.",
+        "term_title": "기준금리",
+        "term_desc": "중앙은행이 시중은행에 돈을 빌려줄 때 적용하는 기본 금리라고 생각하면 쉽다. 이 금리가 오르면 은행들이 일반인에게 빌려주는 대출이자도 함께 오르게 된다. 마치 물의 수위 조절처럼, 금리를 올려 돈을 빌리는 비용을 높이면 경제 속도가 느려지고 물가 상승을 잡을 수 있다.",
+        "invest_point": "금리 인상은 주식시장에 악재로 작용하며, 특히 성장주와 기술주에 타격이 크다. 채권 금리 상승으로 인해 주식 대비 채권의 매력도가 높아지는 경향이 있으므로 자산 배분을 재점검해야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hTlFoVWh4c1kyeDR6Nk5tMDFsaXpMa05SZE9qcEExZUNIdkYtNG9lcUcwclBpTFFtUGt3Qm1SSFBYSEdheURQamVzUE02cHFyMHdidVdlWTBTNVJfVWJkbEUyV1hVYUdQ0gFuQVVfeXFMTWdremRsNzFVcWVudTNPeGxORkxiYUgyLUMySm9DczZ0LW5GanNOcDY2d3phOVRjaG1FSnNXNlZGM1kzcjl0QUQ3QjNSWVVpck40YXRvVzlTMTJEN012Y0h6d05WZE1QbnFEdTFvakE?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "뉴욕증시, 추가 긴축 및 AI 투자 불안에 일제히 급락",
+        "summary": "뉴욕증시는 연준의 추가 긴축 우려와 AI 산업의 자금난 공포로 인해 다우지수가 3.1% 하락하는 등 큰 폭으로 떨어졌다. 나스닥 지수도 3% 이상 급락하며 기술주 중심의 매도세가 집중됐다. 시장은 향후 유동성 축소와 기업 실적 부진 가능성을 우려하고 있다.",
+        "term_title": "유동성",
+        "term_desc": "시장에 풀린 돈의 양을 의미한다. 유동성이 풍부하면 투자자들이 쉽게 돈을 빌려 주식이나 부동산에 투자할 수 있어 자산 가격이 오르기 쉽다. 반대로 유동성이 줄면(돈이 마르면) 투자 자금이 빠지면서 자산 가격이 하락하는 경향이 있다.",
+        "invest_point": "유동성 축소 국면에서는 현금성 자산의 비중을 높이는 것이 안전하다. 변동성이 커지는 시기이므로 분할 매수 전략을 통해 리스크를 관리하는 것이 중요하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QOXVidUNvcm9PS25qX2hSbzlLbDViWGNDVnZvUlVLVlVjcHdsT0o1YktTOWZqVzk5bDRUMFJSTDVzZzZESjJ0d2VCenRLQmY0RnBnOEpIdzVhcUN3eVotREtHSFBnNHFNcGlSdXhraWNiLXVf0gF0QVVfeXFMT1A2NC1IQk9UME5LTGY3UkJWR3l0TURYRkoyUkpUSlRvUVFuVXFib2UtLXlsem8xR1ZlbjlEaWs0a0s0eWtHU09qZVRDNFpCOE9FSkthQ21qQlJzTlFpbXkxbktvaExUaU4zYlF5X0MtZTBuRWc?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "AI 산업 자금난 공포 확산, 관련주 매도세 가속",
+        "summary": "AI 기업들의 막대한 투자 비용에 비해 수익화 시점이 불확실하다는 우려가 커지며 시장이 흔들리고 있다. 'AI 돈줄이 막힌다'는 공포가 뉴욕증시 급락의 주요 원인으로 지목됐다. 고금리 환경에서 대규모 자본이 필요한 AI 산업의 지속가능성에 대한 의문이 제기되고 있다.",
+        "term_title": "CAPE 비율(주가수익비율)",
+        "term_desc": "주가가 이익 대비 얼마나 비싼지 보여주는 지표다. CAPE 비율이 높다는 것은 주가가 이익에 비해 과대평가되었을 수 있음을 의미한다. AI 기업들이 아직 이익을 내기 전인데 주가가 급등했다면, CAPE 비율이 높아져 향후 주가 조정 위험이 크다고 볼 수 있다.",
+        "invest_point": "실적이 뒷받침되지 않는 테마주 투자는 금리 상승기에 큰 손실을 입을 수 있다. AI 산업 내에서도 현금흐름이 안정적이고 수익성이 검증된 기업에 집중하는 것이 바람직하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE91d2N6NUFMNFJySENWNTV6T0g5Y1BEU2VPWDFoX1ctaHQzbERDYmNmNFBXNUNBNnJObGpFdDFfUDE0TzQzNVdpV3VkLVFXNkd0Ml9TU3B6cnI?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "비트코인, 추가 긴축 우려에 48,000달러 하회",
+        "summary": "미국 연준의 추가 금리 인상 전망이 나오면서 위험자산 선호 심리가 위축됐다. 비트코인은 48,000달러 선을 하회하며 하락세를 보였다. 금리 인상은 달러 강세를 유발하고, 이는 비트코인 등 대체자산에 부정적인 영향을 미친다.",
+        "term_title": "위험자산",
+        "term_desc": "가격 변동성이 크고, 경제 상황이나 시장 심리에 따라 가치가 크게 흔들리는 자산을 말한다. 주식, 부동산, 암호화폐 등이 여기에 해당한다. 금리가 오르면 안전한 채권이나 예금에 자금이 몰리면서 위험자산에서 자금이 빠져나가는 경향이 있다.",
+        "invest_point": "금리 인상 사이클에서는 암호화폐와 같은 고위험 자산의 변동성이 극대화된다. 포트폴리오 내 위험자산 비중을 조절하고, 손절매 기준을 명확히 설정해 두는 것이 중요하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE82a3AtY1U3Y3RUV2NrM0xpdHZGbVVYa0lmZTZZRVpNN2ZqWVpIMVZuQ2ZnYU0wYVVMRGt4R0hsYVZCUWNFYXZxMUM4UjU0X3UzUVRDd1JvVDFNc0E5eTVrbFdOMG1rX3JDRXJ3d1ozMUo?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "headline": "연준의 연속 금리 인상과 엔비디아의 규제·보상 이슈가 글로벌 증시와 반도체 섹터를 강타하는 날",
     "items": [
