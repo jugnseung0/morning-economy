@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-12",
+    "headline": "미국 금리 인상과 AI 불확실성, 한국 시장에 혼재된 변동성",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "코스피 5% 급락…미국 긴축·AI 투자 불안",
+        "summary": "미국 연방준비제도의 지속적인 금리 인상과 AI 관련 투자 위험이 확대되면서 한국 증시가 5% 이상 급락했다. 투자자들은 금리 상승에 따른 자금 흐름 위축과 AI 기업들의 실적 불확실성을 우려하고 있다. 이날 코스피는 5천선 아래로 떨어졌다.",
+        "term_title": "금리 긴축",
+        "term_desc": "중앙은행이 물가 억제를 위해 기준금리를 올리는 정책을 말한다. 금리가 오르면 차입 비용이 상승해 기업 투자와 소비가 줄어들어 주식·부동산 등 자산 가격이 하락할 수 있다.",
+        "invest_point": "금리 상승은 채권 가격 하락과 주식 변동성을 확대한다. 투자자는 금리 민감 섹터(부동산·건설)보다 방어적 섹터(헬스케어·필수소비재) 비중을 조정하는 것이 유리하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBmVHU2a3RJcHU1Y1cyMnlwbGwxbDJGbFlaVXhjaHVtb1FQOHBZa2lOUEtVQ3E5dWN4NEctVzJpZWNHMEZnYi1adGdfaXRXRzZSNldsUG5xWEoxNTV3R09Ma2J5eTl6Zw?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "연준·쿡, 추가 금리 인상 시사…1월에도 빅스텝 가능",
+        "summary": "연방준비제도(Fed) 의장 제롬 파월과 재무부 장관 재닛 옐런이 1월에도 금리 인상을 검토하고 있다. 이는 물가 상승 압력이 여전히 강하다는 신호이며, 시장에서는 ‘빅스텝’ 가능성을 염두에 두고 있다. 금리 인상은 글로벌 자금 흐름에 큰 영향을 미칠 전망이다.",
+        "term_title": "연방준비제도(Fed)",
+        "term_desc": "미국의 중앙은행으로, 금리 정책과 통화 공급을 조절한다. Fed가 금리를 올리면 달러 강세와 전 세계 자본 이동이 일어나며, 특히 신흥국 시장에 압박을 가한다.",
+        "invest_point": "Fed 금리 인상은 달러 강세와 해외 투자 자금 회귀를 촉발한다. 한국 투자자는 원화 약세와 수입 물가 상승을 대비해 외화자산 비중을 재검토하고, 금리 민감 섹터의 리스크를 관리해야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wYlctV1ZOVGNIZzFtMGR2MDRYRmxmLTNVYmJfOWJxQ3Q3bjlOTUdNY19iOTVialNFLUJ4OTVVWjNfWVl6djc5V2tUMS0yYUdxN09Gb1pSSGNGeGUzRE9NSm9iWGRDdXcxYklLazJjWEM?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "앤트로픽, AI 위험 평가 상향…‘낮음’→‘불확실’",
+        "summary": "AI 스타트업 앤트로픽이 자체 위험 평가를 ‘낮음’에서 ‘불확실’로 전환했다. 이는 AI 모델의 안전성·윤리적 문제에 대한 우려가 커지고 있음을 의미한다. 투자자들은 AI 기업들의 리스크 관리 능력을 면밀히 살펴볼 필요가 있다.",
+        "term_title": "AI 위험도",
+        "term_desc": "인공지능 시스템이 오작동하거나 악용될 가능성을 평가하는 지표다. 위험도가 높을수록 규제·책임 문제가 늘어나며, 기업 가치에 부정적 영향을 줄 수 있다.",
+        "invest_point": "AI 위험도가 상승하면 해당 기업 주가가 급락하거나 투자 제한이 생길 수 있다. 투자자는 AI 기업에 대한 포트폴리오 비중을 조절하고, 위험 관리 체계가 확립된 기업을 선별하는 것이 중요하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DOWdfakhNRVNMclpBZ0dPVnlXUXJib2pXdmZVUVRNdjdyVEV5Slo1N2hpeHZBNXloTjJmbi1yaVNWdGp1SWtJaTV0R1d2ejZ1d0ZLTlV5Qmc0Sk0?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "[머니플로우] 서학개미, 3배 ETF ‘속슬’ 6.7천억 투입 후 33% 급락",
+        "summary": "해외 주식에 집중 투자하던 개인 투자자들이 3배 레버리지 ETF에 6.7조 원을 투입했지만, 최근 급락으로 33% 손실을 기록했다. 레버리지 ETF는 상승 시 수익을 확대하지만 하락 시 손실도 확대한다. 시장 변동성이 커지면서 투자자들의 위험 인식이 재조명되고 있다.",
+        "term_title": "레버리지 ETF",
+        "term_desc": "기초 지수의 일일 변동률을 여러 배로 추종하도록 설계된 펀드다. 상승장에서는 큰 수익을 기대할 수 있지만, 하락장에서는 손실도 그만큼 확대돼 장기 보유에 부적합하다.",
+        "invest_point": "레버리지 ETF는 단기 트레이딩에 적합하며, 포트폴리오에서 차지하는 비중을 최소화해야 한다. 변동성이 높은 시기에는 현금 비중을 늘리거나 방어적 자산으로 전환하는 것이 안전하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1yRm1YUUNpalJJb1VvbTFzN05tUFNmZlRCcmlFNldIdU1JYWh1WjlsTnV0RFN1Q3Nmd19zZUh1aTdWd0dxeXpMaEJNbHR5a1hVckN5akp4NkFZR0nSAWBBVV95cUxQUzM1Q2dURDNUeER0Y3o5VnM0eXBSWVZZMFIzaXE2RHRhRW5ESU9nc3ByLVdfemE4X1RVTlYxMWRjaEtDLXN2WWNOc21wblFFMmJsaV83OFdXWDkyZ0NVMHU?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-11",
     "headline": "연준의 추가 금리 인상과 AI 산업 자금난 우려가 겹치며 글로벌 증시가 급락하는 긴축 공포의 날",
     "items": [
