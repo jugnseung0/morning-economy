@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-13",
+    "headline": "글로벌 금리 인상 사이클 재점화와 AI 산업의 비즈니스 모델 전환이 시장 변동성을 주도하는 중",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "미국 '두 번 더 인상' 예고 속 한은의 금리 결정 난항",
+        "summary": "미국 연준이 추가 금리 인상을 예고하면서 글로벌 금리 상승 압력이 강화되고 있다. 이에 따라 한국은행도 기준금리 결정에 있어 신중한 접근을 취하고 있으며, 시장에서는 불확실성이 높아지고 있다. 고금리 기조가 장기화될 경우 국내 경기 회복세에 부담으로 작용할 수 있다.",
+        "term_title": "기준금리",
+        "term_desc": "중앙은행이 시중은행에 돈을 빌려주거나 빌릴 때 적용하는 이자율의 기준점이다. 마치 물의 수위 조절 밸브처럼, 금리를 올리면 돈의 흐름이 느려져 물가를 잡을 수 있지만, 기업과 개인의 대출 이자 부담은 커진다.",
+        "invest_point": "금리 상승기에는 채권 가격이 하락하므로 채권 투자는 신중해야 하며, 고금리 환경에서 수익을 내는 금융주나 현금흐름이 좋은 방어주에 주목할 필요가 있다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51eURtRmpFR1p5Q1g4dE9vM1JPV3NJNnEzNktjRjhJdTRHZjAyVkhKczdoQkNBZzlkcXJ1M3JtRFFhMzJ3THdRdkdjU3huNk90dlFUYg?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "반도체 수출 호조로 원화 강세 지속, 환율 변동성 확대",
+        "summary": "달러 강세에도 불구하고 반도체 수출 증가로 인한 외화 유입이 원화 가치를 지지하고 있다. 그러나 일본과 유럽의 추가 긴축 가능성 등 글로벌 변수로 인해 환율 변동성이 커질 수 있다. 수출입 기업들은 환율 리스크 관리에 더욱 신경 써야 할 시점이다.",
+        "term_title": "환율",
+        "term_desc": "한국의 돈(원화)을 다른 나라 돈(달러 등)으로 바꿀 때의 비율이다. 환율이 오르면(원화 약세) 수출은 유리해지지만 수입 물가는 오르고, 환율이 내리면(원화 강세) 수입은 저렴해지지만 수출 경쟁력이 약해질 수 있다.",
+        "invest_point": "원화 강세 국면에서는 수입 의존도가 높은 산업이나 해외 자산 비중이 높은 펀드에 유리할 수 있으며, 환헤지 여부를 확인하는 것이 중요하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1neW44VnBLLUQxdUIxSEhtbHU4SWZkbXBSdjZqamI0TElYaUdORlJXWld5a0poRzNtaXNsc1E1X0ZMUHE4YWVVb1FqMVlfR3FMQ1ZfU09xbktZMkE?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "엔비디아, AI 서버 '판매' 대신 '임대' 모델 전환",
+        "summary": "엔비디아가 AI 서버를 직접 판매하는 대신 임대 형태로 제공하는 비즈니스 모델로 전환하고 있다. 이는 고객사의 초기 투자 부담을 줄여주는 동시에 엔비디아의 지속 가능한 수익원을 확보하려는 전략이다. AI 인프라 시장이 성숙기에 접어들며 수익 구조가 다변화되고 있음을 시사한다.",
+        "term_title": "SaaS (Software as a Service) 모델 확장",
+        "term_desc": "소프트웨어를 사서 쓰는 것이 아니라, 월 구독료만 내면 클라우드를 통해 서비스를 이용하는 방식이다. 엔비디아가 하드웨어인 서버까지 이 방식으로 바꾸는 것은 '소유'보다 '사용'을 중시하는 트렌드를 반영한 것이다.",
+        "invest_point": "AI 하드웨어 제조사들의 매출 구조가 일회성 판매에서 반복적 수익(임대료)으로 바뀌면 주가 변동성이 줄고 안정적 성장주로 재평가될 수 있다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE84cDcxRGNqX2FQYURvTER6d2xnQmlkaElSV2ZyYnVFUWhTNUd5cVJNRmdOXy15UkNkcE44LS0wN21UUGlwbnZQQVRJaTdTdDZpYnUtOEp1RjRFcjZobEtTSmNCSWZnZw?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "CES 앞두고 휴머노이드 로봇 ETF 수익률 급등",
+        "summary": "삼성전자 등 주요 기업들의 로봇 기술 발표가 임박한 CES를 앞두고 휴머노이드 로봇 관련 ETF가 한 달간 30%의 수익률을 기록했다. 시장이 차세대 AI 하드웨어 플랫폼으로 로봇을 주목하고 있음을 보여준다. 테마주 투자가 과열될 수 있어 실적 기반 검증이 필요하다.",
+        "term_title": "테마주 (Thematic Stock)",
+        "term_desc": "특정 기술이나 트렌드(예: AI, 로봇, 바이오)에 따라 가치가 오르는 주식이다. 실제 이익보다는 미래 성장 가능성에 대한 기대감으로 가격이 형성되므로, 트렌드가 바뀌면 급락할 위험도 크다.",
+        "invest_point": "테마성 투자는 단기 변동성이 크므로 소액으로 분산 투자하거나, 관련 기업의 실제 매출 비중을 확인한 후 진입하는 것이 안전하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kLWdlamVIUE1XRUlBUHRQNVg1U3N4akdydi1TRXRhNWtra2ppZVBvdS00R0I3VmdfUnBTSlU3OTNLVjdteWRPT1ZMSkZVLVhPZzBWSUhxLWFtaF9fMUQ5RGloR3Y4Yzc20gFuQVVfeXFMT1Rid2F2M0h2RTMtWHpybjBaakYzMW1QbjhNQlRXQXVpYzRUWGdRNmczX0VaUmh0TUJ4ckVQS3ltTkI3MEJYM3lrQWlsWVVSMV9SakkzVTY5SVQzVWVJOWFDTFFwa2JGTnlUM2tNdWc?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-12",
     "headline": "미국 금리 인상과 AI 불확실성, 한국 시장에 혼재된 변동성",
     "items": [
