@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-14",
+    "headline": "고금리 장기화 속 부동산 시장 변동성과 AI 주도 증시 재편이 맞물린 복합적 경제 국면",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "저금리에서 고금리 시대로의 패러다임 전환과 한국 경제 영향",
+        "summary": "30년 만에 이어진 저금리 시대가 끝나고 고금리 시대로의 전환이 본격화되고 있다. 금리 상승기는 대출 이자 부담을 늘려 가계와 기업의 소비·투자 심리를 위축시킬 수 있다. 이에 따라 한국 경제는 물가 안정과 성장률 둔화 사이에서 균형점을 찾아야 하는 과제를 안고 있다.",
+        "term_title": "금리 (Interest Rate)",
+        "term_desc": "돈을 빌리거나 빌려줄 때 발생하는 비용이자 수익률의 기준이다. 마치 물의 수위와 같아서 금리가 오르면 돈의 가치가 높아져 대출이 비싸지고, 반대로 금리가 내리면 돈이 풍부해져 대출이 쉬워진다. 이 수위 변화가 경제 전체의 흐름을 결정짓는 핵심 변수다.",
+        "invest_point": "고금리 환경에서는 이자 수익이 높은 금융상품이나 채권 투자가 매력적이지만, 주식과 부동산 등 자산 가격은 하락 압력을 받을 수 있다. 투자 시 현금흐름이 안정적인 방어주나 고배당 종목에 대한 비중 조절을 고려해야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLVDJ3ZElWNkQzMUNnNHRXY3M0UDVRVC1pWlBONDZoVTI0OURub24yOXlwVU00ZFlqOUpOSjlxVzRxRUxlcGZyWDZuMExFUzJBMW5jTV9KX2c5dw?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "서울 아파트값 하락 전환과 지역 부동산 시장 파급 효과",
+        "summary": "서울 아파트 가격이 하락세로 전환되면서 인근 강원도 등 지역 부동산 시장에도 영향을 미치고 있다. 수도권 중심의 가격 조정 신호가 지방으로 확산될 가능성이 제기되고 있다. 이는 부동산 시장의 전반적인 수요 위축과 심리 위축을 반영한다.",
+        "term_title": "부동산 사이클 (Real Estate Cycle)",
+        "term_desc": "부동산 시장이 호황과 불황을 반복하는 주기적 흐름을 말한다. 마치 계절이 바뀌듯, 가격이 오르는 상승기, 정점, 하락기, 바닥을 거친다. 현재는 상승기에서 하락기로 넘어가는 국면으로, 과거의 '영원한 상승' 신화가 깨지는 시점이다.",
+        "invest_point": "부동산 투자 시 지역별 가격 격차와 수요 탄력성을 꼼꼼히 분석해야 한다. 서울의 가격 조정이 지방으로 전이되는 과정에서 유동성이 부족한 지역은 더 큰 가격 하락을 겪을 수 있으므로, 유동성과 실수요가 탄탄한 핵심 지역 위주로 접근하는 것이 안전하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IUEFTS3dCdGhCNlY5SXhJTVJuaHNJR1A5TTJHRmlRZGFOeZobEZpN0EzdXVISmtsYXZfWC1YNHlQRFZmSTh0cUNrZVduRUtIcms4V1lXaUNDLWM?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "AI 투심 회복과 반도체 중심의 증시 반등 기대",
+        "summary": "AI 관련 투자 심리가 회복되면서 반도체 주를 중심으로 코스피의 상승 출발이 전망된다. 마이크론 등 주요 반도체 기업들의 실적 발표가 시장 방향성을 결정짓는 핵심 지표로 주목받고 있다. AI 인프라 투자 확대 기대감이 기술주 전반의 밸류에이션을 지지하고 있다.",
+        "term_title": "섹터 로테이션 (Sector Rotation)",
+        "term_desc": "자금이 특정 산업(섹터)에서 다른 산업으로 이동하는 현상을 말한다. 마치 사람들이 붐비는 식당에서 한산한 식당으로 자리를 옮기듯, 수익률이 높은 섹터에서 낮은 섹터로, 또는 성장주에서 가치주로 자금이 이동한다. 현재는 AI·반도체 섹터로의 자금 유입이 두드러진다.",
+        "invest_point": "AI 테마주 투자는 실적 기반이 있는지 확인해야 하며, 단순 테마 추격 매수는 위험하다. 반도체 업황 사이클과 글로벌 빅테크의 CAPEX(자본지출) 계획을 모니터링하며, 실적 발표 전후의 변동성에 대비한 분할 매수 전략이 유효하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SQ1VwSEpobTkwd29tTFRDaDBCWl9kdDRtTE9pWGRmQ1d6Qkw1NG9mdnNzNDZvbXc2Y25lS2dBZkNiWXV1VmpzbHBkazZZYmN2Q1d6S0FHaWcxVTFf?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "하락장에서의 ETF 동조화 현상과 로봇·반도체 ETF 차별화",
+        "summary": "주식 시장이 하락할 때 개인 투자자들이 ETF를 통해 유사한 자산에 집중 투자하며 '동조화'가 3배로 급증했다. 로봇 ETF는 12% 상승한 반면, 반도체 레버리지 ETF는 17% 급락하는 등 섹터 간 차별화가 뚜렷했다. 이는 시장 불확실성 속에서 테마별 변동성이 극대화되고 있음을 보여준다.",
+        "term_title": "레버리지 (Leverage)",
+        "term_desc": "본인 자금보다 많은 금액을 빌려 투자하는 것을 말한다. 마치 지렛대를 이용해 무거운 물체를 쉽게 들어올리듯, 수익을 극대화할 수 있지만, 손실도 그만큼 커진다. 하락장에서는 레버리지 효과가 역으로 작용해 원금 손실이 가속화될 수 있다.",
+        "invest_point": "레버리지 ETF는 단기 트레이딩용이며, 장기 보유 시 복리 효과의 역전으로 인한 자산 감소 위험이 있다. 시장 하락기에는 레버리지 상품 비중을 축소하고, 방어적 성격의 섹터나 현금성 자산으로 포트폴리오를 재편하는 것이 중요하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9XLUJMTnlTaG0wT05uLXpTdWdsVHlYTWhaOS1WRzBvMzNrRFM5Wk1PNnJnVjdxMGtKQld3UDBNeDZPSHk4RnZtZDR4VGwyQTlrWlE?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-13",
     "headline": "글로벌 금리 인상 사이클 재점화와 AI 산업의 비즈니스 모델 전환이 시장 변동성을 주도하는 중",
     "items": [
