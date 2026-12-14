@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-15",
+    "headline": "달러 강세와 AI 불확실성이 시장을 흔들고, 반도체 투자 기회가 부상한다",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "하반기 달러-원 평균환율 100원 '뚝'…2009년 후 최대 낙폭",
+        "summary": "달러 대비 원화가 100원을 넘어 2009년 이후 가장 큰 폭으로 약세를 보였다. 원화 약세는 수입 물가 상승과 해외 채무 부담을 키운다. 정책당국은 환율 안정을 위한 외환시장 개입 가능성을 검토 중이다.",
+        "term_title": "환율 변동성",
+        "term_desc": "환율 변동성은 한 나라 통화가 다른 통화에 비해 얼마나 크게 오르내리는지를 말한다. 마치 물에 뜬 배가 파도에 따라 흔들리는 것처럼, 변동성이 크면 기업과 투자자는 리스크를 더 크게 느낀다.",
+        "invest_point": "원화 약세는 수출 기업에 유리하지만, 해외 원자재 비용 상승으로 수입 기업은 압박을 받는다. 투자자는 환 헤지 전략과 수출 중심 기업 주식에 주목한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5BMTA2VzlKWlhDNXYwdGZnOV9wcjZUdHhIVzkzMU51b2owMXFUSGp2RXFzdG50OElya250SnNSaWpoNXp5YjVFb3FCdm45aFh5T0drNjZUZ0F1QUI5RzBwa2JDU3loTk5GcTJFZHpiQ010UQ?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "\"세계 경제 225조 증발, 한국·대만 최대 타격\"…AI 거품 충격 시나리오",
+        "summary": "전문가들은 AI 투자 과열이 전 세계적으로 225조 원 규모의 가치를 소멸시킬 위험을 경고한다. 특히 한국과 대만은 AI 중심 산업 비중이 높아 큰 타격을 받을 수 있다. 정책 대응과 기업의 리스크 관리가 시급하다.",
+        "term_title": "AI 거품",
+        "term_desc": "AI 거품은 인공지능 기술에 대한 과도한 기대와 투자 열풍이 실제 실적보다 크게 부풀어 오르는 현상을 의미한다. 거품이 터지면 주가 급락과 기업 가치 하락이 뒤따른다, 마치 비눗방울이 터지는 것과 같다.",
+        "invest_point": "AI 관련 주식은 단기 급등 후 조정 위험이 크므로 포트폴리오 비중을 적절히 조절한다. 대체 투자로는 AI 인프라를 지원하는 반도체와 클라우드 기업을 고려한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBNcVZYdEl4V2hHMkRNNFpia3FPWkJsZ1VpT2ZIak9IZFl0dHVFRlNTb19TSXF1dFFHQ1dGcHhnZjByMkpSZVo3eTZQLWNYRnhLc2JtbDczUzQtc1hzeVZNMjJLYWdxRlF10gFuQVVfeXFMTjZIUTEzZUxYazlkWUlXZEoyS0FyUVVobzJMbXBtNHNjWkc3Zko3aWtqLTNkQ1pBcGZXbjh3QTZweWpTQVJaUVY3QzNsN0dKQmM0WjVUUXd6dTlZa1RESW9XNlY5UVJaZ0F6bkhHUVE?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "SK하이닉스, 일본에 첫 반도체 공장 추진",
+        "summary": "SK하이닉스가 일본에 최초의 반도체 파운드리 공장을 건설한다는 계획을 발표했다. 현지 공급망 확보와 일본 시장 진출을 목표로 하며, 차세대 메모리와 파운드리 기술을 동시에 확대한다. 이는 글로벌 반도체 경쟁 구도에 새로운 변수를 만든다.",
+        "term_title": "반도체 파운드리",
+        "term_desc": "파운드리는 고객의 설계대로 반도체를 제조해 주는 서비스를 말한다. 마치 맞춤형 케이크를 주문해 만드는 제과점처럼, 파운드리 업체는 설계만 제공하면 제품을 생산해준다.",
+        "invest_point": "파운드리 수요가 늘면 관련 장비·소재 기업도 성장한다. 투자자는 SK하이닉스와 파운드리 장비 공급업체에 장기적인 성장 기대감을 부여한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zVHFWM01lWmUySWJXQWNNNExQWUF3eks1Y19ZM1YyQ0ZsamxoYXc4SDVJUlBTTEhFRkpXRFY3M3JrS0dPZzg0RTBfWDFkdEtmbUFWNWYxdklWaWhfZXBCTg?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "뉴욕증시, AI 투자·고금리 우려 지속‥3대지수 1%대 하락",
+        "summary": "미국 증시는 AI 관련 투자와 지속되는 고금리 우려로 주요 지수가 1% 이상 하락했다. 기술주와 은행주의 약세가 시장 전반에 영향을 미쳤으며, 투자 심리는 여전히 불안정하다. 향후 금리 정책과 AI 기업 실적이 관건이 될 전망이다.",
+        "term_title": "고금리",
+        "term_desc": "고금리는 중앙은행이 기준금리를 높게 유지하는 상황을 뜻한다. 금리가 오르면 기업의 차입 비용이 늘고, 소비자 대출 이자도 상승해 경기 둔화 압력이 커진다.",
+        "invest_point": "고금리 환경에서는 배당주와 필수소비재처럼 금리 민감도가 낮은 섹터가 상대적으로 안전하다. AI 기업은 실적 회복 여부를 면밀히 살피며 포지션을 조정한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5mMGpHT1hXUkVYbDE0Qm5UN3hJNHZzTG5mMG9GUjk4d1VFZmhORFB3TzByVDZmaDBfOGdhZ0pqR2IxU2drMWo5N0V5NS1BdDNnVWdiSHJlVzZoT0dBS0tiYWJKZDBNYkpQMGZFS0NiMVBUUzNaWmfSAXZBVV95cUxOX2Q5Rko4a2JYcVZ1S0lRazNyNDNIUGRKQ3lmcmIzeUt6M2EwU3Zlb2pmZVdKaXotWmhSVnBwVDBoMzNtXzdwV2JBc2dpd3d2d3VCUlZ0RThaS1JaenItQTRsemc0OXJQZ2tSVmtCVWI2c090N2tB?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-14",
     "headline": "고금리 장기화 속 부동산 시장 변동성과 AI 주도 증시 재편이 맞물린 복합적 경제 국면",
     "items": [
