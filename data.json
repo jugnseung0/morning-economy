@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-16",
+    "headline": "AI와 금리·환율이 뒤얽힌 오늘의 시장 흐름",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "뉴욕 연은 총재, 내년 추가 금리 인상 필요 언급…AI 열풍 탓",
+        "summary": "뉴욕 연방준비은행 총재는 내년에도 금리 인상이 필요하다고 강조했다. 그는 인공지능 투자 열풍이 물가 상승 압력을 높이고 있다고 지적했다. 금리 인상은 금융시장 전반에 영향을 미칠 전망이다.",
+        "term_title": "금리",
+        "term_desc": "금리는 중앙은행이 정하는 대출 비용의 기준이다. 마치 물가를 조절하는 온도조절기처럼, 금리가 오르면 대출이 비싸지고 소비와 투자가 줄어든다.",
+        "invest_point": "추가 금리 인상은 주식·채권 가격을 하락시킬 가능성이 있다. 특히 고배당주와 부동산 관련 주식에 주의가 필요하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pdXo3Vmo1dzdkcXd4elFhY1Ewd29FaWtfTkhkMmRNVktYRW5ibVBoeF9DemRxMllZbGRkc3JxejZOZHVVRzJmSk90SGVONWVMWGhnTnVGQTBTdw?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "원·달러 환율, 달러 숨고르기에도 상승 압력…1340원대 공방 주목",
+        "summary": "달러 강세에도 원화는 1,340원대에 머물며 상승 압력을 받고 있다. 외환시장은 미국 금리 정책과 국내 물가 상승을 두고 균형을 찾고 있다. 환율 변동은 수출·수입 기업에 직접적인 영향을 미친다.",
+        "term_title": "환율",
+        "term_desc": "환율은 한 나라 통화와 다른 나라 통화 간의 교환 비율이다. 마치 두 나라 사이의 무역 가격표와 같아, 환율이 오르면 수입품이 비싸지고 수출품은 경쟁력이 높아진다.",
+        "invest_point": "원화 약세는 해외 매출 비중이 높은 기업에 긍정적이지만, 원자재 수입 기업은 비용 상승 위험이 있다. 환율 헤지 전략을 검토해볼 필요가 있다.",
+        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52SHRhRTdLRkNoU1h5cFNyd1ZsQURJMWJhX1lvOTktT09XZ3VvQS1ScDJfbE5ITWxBRU1yTGw0bTN2VmxMcXFHY3FzU2dPRHVaQVRPWFFrQzlfdTJCVWhvY01DalY4cHV2c1p4TG9fSjN4VHlM?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "미국 의회, 한국 등 10개국 AI칩 수출허가 예외 적용 내역 요구",
+        "summary": "미국 의회는 한국을 포함한 10개국에 대한 AI칩 수출 허가 예외 적용 내역을 상세히 요구했다. 이는 반도체 공급망 안보와 기술 경쟁을 강화하려는 움직임이다. 해당 국가들의 수출 정책 변화가 예상된다.",
+        "term_title": "AI 칩",
+        "term_desc": "AI 칩은 인공지능 연산에 특화된 반도체이다. 마치 뇌처럼 복잡한 계산을 빠르게 처리해, 자율주행·클라우드 등 다양한 분야에 쓰인다.",
+        "invest_point": "수출 제한이 강화되면 해당 기업들의 매출 성장에 제동이 걸릴 수 있다. 반도체 관련 주식과 공급망 기업을 주시하고, 정책 리스크를 포트폴리오에 반영한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zS0Q1Wk16LTRjOFVrNXU5eVdFbEN3Z1ZPVWJRd1hwTncyREFOclBiT0hUSEI4U210ZHVuVjh2ZUd6V0xvQkthdTZqVmNiN0NobnVsR1JmZnpIYW8?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "코스피 ‘5000선’ 간신히 사수···SK하닉 자사주 매입 종료 임박, AI 산업 우려 지속",
+        "summary": "코스피가 5,000선을 유지했지만, SK하이닉스의 자사주 매입이 곧 종료될 전망이다. 동시에 AI 산업에 대한 규제와 수요 불확실성이 지속되고 있다. 이는 반도체 주가에 변동성을 높일 수 있다.",
+        "term_title": "자사주 매입",
+        "term_desc": "자사주 매입은 기업이 자체 주식을 사들여 시장에 유통되는 주식 수를 줄이는 행위다. 주가를 부양하고 주당순이익을 높이는 효과가 있다.",
+        "invest_point": "매입 종료는 주가 지지선이 약해질 위험을 내포한다. AI 관련 반도체 기업의 실적 전망과 정책 변화를 함께 검토한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1Lb3l2dXlzX21LWi05NTdZZU1LbkZyUzF6Tl9KT1VmODE0S0xncWdIclVVY295amljNmpNdkd1UTBKdGMwWE93WDJXMTFUSi1rYXFaS2pRaFRFQdIBX0FVX3lxTE5MVndZQVFjMElXRkJENkxXMnNZSTMyUHVDUm94N1AtNjdWaEhXZXc1Z2JKZmZYTWRYZlBMNXFCN2FEWUdWaDlyVkhsTmxCQ2RvM0g3bVJCX1RFYTRPNl9F?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "headline": "달러 강세와 AI 불확실성이 시장을 흔들고, 반도체 투자 기회가 부상한다",
     "items": [
