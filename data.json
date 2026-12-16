@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-17",
+    "headline": "글로벌 금리 상승과 AI 반도체 열풍이 시장을 양분한다",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "미국 국채금리 상승…10년물 4.9% 육박, 30년물 5.3% 근접",
+        "summary": "미국 10년물 국채 수익률이 4.9%에 가까워졌고, 30년물은 5.3%에 접근하고 있다. 금리 상승은 채권 가격 하락과 주식 시장 변동성을 높인다. 투자자들은 금리 민감 섹터의 리스크를 재평가하고 있다.",
+        "term_title": "국채 수익률",
+        "term_desc": "국채 수익률은 정부가 빌린 돈에 대해 투자자가 요구하는 이자율이다. 수익률이 오르면 채권 가격은 떨어지고, 반대로 주식 등 위험자산의 매력이 감소한다. 마치 물가가 오를 때 물건값이 올라가는 것과 비슷하다.",
+        "invest_point": "수익률 상승은 금융주와 부동산 REIT 등 금리 민감 섹터에 압박을 주며, 채권 포트폴리오의 재조정이 필요하다. 단기 금리와 연동된 변동성 지표를 주시하라.",
+        "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nQ2RDaXlLa1NZSkJHSldrc1lqRDI5UEpqeWQ2dW9IVjl3MFp2ZzZlOERhVl9hdGt1TF9MaTc0ZFRZTmFfSGhIX0ZPN0dENUJKdUxoWjFGak5FZ05EWGV1bDRqb1h5WDg?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "[뉴욕환시] 금리도 증시도 美 독주…달러인덱스, 21개월來 최고",
+        "summary": "달러 인덱스가 21개월 만에 최고치를 기록하며 전 세계 통화 대비 강세를 보이고 있다. 미국 금리와 증시 상승이 달러 강세를 견인하고 있다. 이 흐름은 신흥시장 통화와 원자재 가격에 압력을 가한다.",
+        "term_title": "달러 인덱스",
+        "term_desc": "달러 인덱스는 달러가 주요 6개 통화 대비 얼마나 강한지를 나타내는 지표다. 인덱스가 오르면 달러가 다른 통화에 비해 가치가 상승한다는 뜻이며, 수입 물가 상승과 해외 투자 매력도 변한다. 마치 팀 경기에서 우리 팀이 점수를 앞서가는 상황과 같다.",
+        "invest_point": "달러 강세는 원자재와 신흥시장 주식에 부정적 영향을 미치므로, 해당 섹터에 대한 헤지 전략을 고려한다. 동시에 달러 기반 채권과 금 투자 매력도가 상승한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zY05vMEYwQlVXNEJkWWVKcW5GdDJ1S2dVYmhJX0hlLXRhM0g2MEdNX1d4VnVSX0dkRGtfcnNKMTE3SHJsRkoxTVpXbnpncHozQmFZRDU4ZVNRWHl6Y1lQV3ZMdldOQ3BOdG80WFVuMlNrdw?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "뉴욕증시, AI 반도체주 반등에 일제히 상승…나스닥 1.5%↑",
+        "summary": "AI 전용 반도체 기업들의 주가가 급등하면서 나스닥이 1.5% 상승했다. 투자자들은 AI 모델 학습에 필수적인 고성능 칩 수요가 지속될 것으로 기대하고 있다. 이번 상승은 반도체 공급망 회복과 맞물려 있다.",
+        "term_title": "AI 반도체",
+        "term_desc": "AI 반도체는 인공지능 연산을 빠르게 처리하도록 설계된 고성능 칩이다. 데이터센터와 클라우드 서비스가 늘어나면서 수요가 급증하고 있다. 마치 고속도로에 새로 만든 고속 차선처럼, 데이터 흐름을 빠르게 만든다.",
+        "invest_point": "AI 반도체 기업은 매출 성장과 높은 마진을 기대할 수 있어 장기 포트폴리오에 매력적이다. 다만, 공급 과잉 위험과 기술 경쟁을 감안해 기업별 R&D 파이프라인을 점검하라.",
+        "source_url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jdGFPaTg5My1RbkhnLUNGc25EQUNrWW02WnlQTWM3aGhjVVM3dm5ueG5fSjBlSnEyMmNkV3k3VnZmSUxSU2I1TFItRTlTMC1MeVJmNnROZzRKcC0yUXNkTE5wWlpmbGc?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "삼성전자, 텍사스 투자 181조 원으로 확대‥공장 3곳 추가 건설",
+        "summary": "삼성전자가 텍사스에 181조 원 규모의 파운드리 팩을 추가로 건설한다는 계획을 발표했다. 기존 투자에 이어 3개의 신규 공장을 더 짓게 되면서 생산 능력이 크게 늘어난다. 이는 미국 내 반도체 공급망 강화와 현지 고객 확보를 목표로 한다.",
+        "term_title": "파운드리 팩",
+        "term_desc": "파운드리 팩은 반도체를 제조하는 공장 단위 시설을 말한다. 팩이 클수록 더 많은 칩을 동시에 생산할 수 있어 규모의 경제를 실현한다. 마치 대형 공장이 늘어나면 더 많은 제품을 저렴하게 만들 수 있는 것과 같다.",
+        "invest_point": "삼성전자의 현지 생산 확대는 미국 시장 접근성을 높이고, 무역 리스크를 감소시켜 장기 성장 동력을 제공한다. 투자자는 건설 단계별 자본 투입 시점과 현지 정책 지원을 체크한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52V0hZcDZ0YVlaSDVWTWJEMU5oQkNxbzFTbFhYWTd5MGdkZDlpYzBhMTNETHBTMDBwbVZ3YTZpYzlHWVRRdjdmc2hvR1BiR2x4OC1ZaENsRldxQ3VMRGRvUDRrVy1aMWhBUmFkZkZDSlVQMlB1bkHSAXZBVV95cUxOOU8tbXRPeU5ybHZXMU80a1FVYkVldGhnLVNrc242YjNUNl9SSGZqU092cDVZd2pDeldNWkpZWmdUazB5cVRzYzNwaFVpYnFfUFJ3VjMwTlp6YThFaWhOb1VFb1plLW1teng0cmRHVUVkS3hMRmN3?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-16",
     "headline": "AI와 금리·환율이 뒤얽힌 오늘의 시장 흐름",
     "items": [
