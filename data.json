@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-18",
+    "headline": "글로벌 금리 상승과 AI·반도체 열풍이 시장 판도를 바꾸는 날",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "미 연은 총재들 “내년 금리 인상 더 필요···인플레 억제해야”",
+        "summary": "연방준비제도(Fed) 관계자들이 내년 추가 금리 인상을 검토한다는 입장을 밝혔다. 인플레이션 압력이 여전히 강해 정책 긴축이 필요하다는 뜻이다. 이로써 미국 채권 수익률이 상승하고 주식 시장 변동성이 커질 전망이다.",
+        "term_title": "연방준비제도(Fed) 금리 정책",
+        "term_desc": "Fed는 미국 경제의 ‘심장 박동’처럼 금리를 조절해 물가와 성장 사이를 맞추는 역할을 한다. 금리를 올리면 돈을 빌리는 비용이 늘어나 소비와 투자가 줄어들고, 반대로 내리면 경기 부양 효과가 있다.",
+        "invest_point": "채권 가격 하락과 주식 변동성 확대가 예상되니 금리 민감 섹터(부동산·유틸리티) 보유 비중을 재조정하고, 인플레이션 방어형 자산(금·인플레이션 연동채) 검토가 필요하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDeUZ6dTZrOVU0Ym1udVMxc3FRTHNXSlV3SzduMEZpY2IzTEJEVTNteWE3ellZeVRhMmx2MnYzUE9Pa29vUE82RDVOSExIOUpOcVVzRnc1ZXNWUdIBX0FVX3lxTFB3VVpaekg3dkJZcGRuZHdRdVpJRTFVU1VVMlVwQ3ZtTnhZR05JZHNXdmhxRF8zZDE2NWx1dWFTYUE2Sm5pWldSNjkxalBUNngzUzZoVG1aZ1lVTmJLTGJB"
+      },
+      {
+        "category": "거시경제",
+        "title": "ECB, 기준금리 0.25%포인트 인상",
+        "summary": "유럽중앙은행(ECB)이 기준금리를 0.25%포인트 인상해 올해 세 번째 금리 인상을 단행했다. 물가 상승률이 목표치를 상회해 추가 긴축이 필요하다는 판단이다. 유로화는 강세를 보이며 유럽 주식 시장에 상승 압력이 가해질 가능성이 있다.",
+        "term_title": "유럽중앙은행(ECB) 기준금리",
+        "term_desc": "ECB는 유로존 전체의 ‘온도계’ 역할을 한다. 금리를 올리면 대출 비용이 올라가 소비와 기업 투자가 둔화돼 물가 상승을 억제한다. 반대로 내리면 경기 부양 효과가 있다.",
+        "invest_point": "유로존 채권 수익률이 상승하고 은행주가 상승할 수 있다. 금리 상승기에 유로화 강세가 지속될 경우, 수출 비중 높은 기업은 환위험을 관리하고, 금리 방어형 자산(채권, 고배당주) 비중을 늘리는 것이 유리하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ydUdWbUJkZDdibjB6UzMzNUM1eG1rakVDYmJTd0FjckV0TTB2VUxnNXBrdG8zQ1dYeG9FX1VWa2dzNG93SUtZRk85QUlkQTYxN1ZzcTdiM0Jsa05rNlhHa1MzRVFTeGVadlJUb0xYZTR2QQ"
+      },
+      {
+        "category": "투자/산업",
+        "title": "[뉴욕증시] AI 투자 낙관론 재점화…필리 지수 9% 급등 마감",
+        "summary": "AI 관련 주식에 대한 낙관론이 다시 살아나면서 필리 지수가 하루 만에 9% 상승했다. 주요 AI 기업들의 실적 기대감과 신규 투자 펀드 출시가 시장을 견인하고 있다. 투자자들은 AI 섹터에 대한 포트폴리오 비중을 확대하고 있다.",
+        "term_title": "AI 주식 펀드",
+        "term_desc": "AI 주식 펀드는 인공지능 기술을 활용하는 기업에 집중 투자하는 펀드다. 마치 ‘AI 전용 농장’에 씨앗을 뿌리는 것처럼, 성장 잠재력이 큰 기업들을 모아 수확을 기대한다.",
+        "invest_point": "AI 기업은 고성장 기대감으로 변동성이 크므로, 분산 투자를 위해 ETF나 펀드 형태로 접근하는 것이 안전하다. 동시에 기업 실적과 규제 동향을 주시해 과열된 투자에 대비한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1BN0p2blB0ZWFfM2U3SHoyLWtBVkZyQ1BrRWplYzJhZ0JGdXZwX0tYSlROdC1sdFVCZ05wdjlSVnVTYzRyaE81Q2JwZ09CdUFyTnI3QlhaS19hNlNLNkc1b2RMUVBNYTRGTkxLUXBENjc"
+      },
+      {
+        "category": "투자/산업",
+        "title": "[뉴욕환시] 금리보다 '반도체'…필리지수 급등에 달러 약세",
+        "summary": "반도체 섹터가 시장을 주도하며 필리 지수가 급등했고, 이에 따라 달러는 약세를 보였다. 반도체 수요 회복과 공급망 개선이 투자 심리를 끌어올렸다. 투자자들은 반도체 관련 주식과 ETF에 관심을 집중하고 있다.",
+        "term_title": "반도체 사이클",
+        "term_desc": "반도체 사이클은 수요와 공급이 교차하면서 주가가 오르내리는 주기를 말한다. 마치 파도처럼 상승과 하강을 반복하지만, 기술 혁신이 파도를 높이는 역할을 한다.",
+        "invest_point": "반도체 주식은 경기 회복기에 강세를 보이므로, 경기 전망과 재고 수준을 체크한다. 동시에 공급 과잉 위험을 대비해 포트폴리오에 방어형 섹터(헬스케어·소비재)를 함께 배분한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5OaW16S1o2SXVlYTZzb3BuX0lyTW9MelpPMS1yOVV2MmhDQmlTaEdlbC1OUC1fR3JzMUhYT1V4TVVRLVpYT1pMWW1vNW82dGdZU2V5Qm14cU9fTmNOOFZyMmFrUk1RRHh1QkNGS3FZU2dMQQ"
+      }
+    ]
+  },
+  {
     "date": "2026-12-17",
     "headline": "글로벌 금리 상승과 AI 반도체 열풍이 시장을 양분한다",
     "items": [
