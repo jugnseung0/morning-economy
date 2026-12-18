@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-19",
+    "headline": "글로벌 경기 불확실성 속, 부채·금리 상승과 반도체·AI 투자 흐름이 교차한다",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "추경 두 번 지난해 정부부채 1,427조…GDP 대비 53.3% 역대 최대",
+        "summary": "2025년 대비 정부가 추가로 추경을 두 차례 시행해 총 부채가 1,427조 원에 이르렀다. 부채 비율은 GDP의 53.3%로 사상 최고치를 기록했다. 재정 건전성에 대한 우려가 커지고 있다.",
+        "term_title": "정부부채 비율",
+        "term_desc": "정부가 빌린 돈을 국내총생산(GDP)으로 나눈 비율로, 국가의 재정 건전성을 가늠하는 지표다. 비율이 높을수록 채무 상환 부담이 커져 금리 상승 압력이 생긴다.",
+        "invest_point": "채권 금리 상승과 재정 적자 확대가 주식·채권 시장에 부정적 영향을 미칠 수 있다. 투자자는 재무 건전성이 높은 기업과 인플레이션 방어 자산을 검토한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZWHNqdDRGdzQzXzdBUUZRY2VpVnhqTE5oMmdJRVhTejZBTS0xVklFVTB1YXpvRkkyRl9qODNkTTFDT1FwTkVKVkJORFRTVkdVOElldEpuN1BqNl9Mcmc?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "일본, 물가 불안에 금리 또 인상...31년 만에 최고 수준",
+        "summary": "일본은행이 물가 상승 압력에 대응해 기준금리를 0.75%로 인상했다. 이는 1995년 이후 가장 높은 수준이다. 엔화 약세와 해외 자본 유입에 영향을 미칠 전망이다.",
+        "term_title": "금리 인상",
+        "term_desc": "중앙은행이 대출 비용을 높이는 정책으로, 물가 상승을 억제하려는 목적이다. 금리가 오르면 기업·가계 차입 비용이 늘어나 경기 둔화 효과가 있다.",
+        "invest_point": "엔화 약세와 금리 차이로 인해 캐리 트레이드가 활성화될 수 있다. 투자자는 엔화 기반 자산과 일본 주식의 변동성을 주시한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvWUhsUlBGclh6QmJnVjBiNFZQZkRiUHRtemVGWUhUWV9qZjctMV94VVRkT1B1UjRRaGpKbHp3TTZ4ZjZNUEJ2VDBYMVBwUXIyZEl0ZlNadXhqNzJRdnV2dWlDbERPWWhNOWlrU1lqVnZCZmdqeUE?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "코스피, 美 반도체주 급등에도 약보합 출발…마이크론 시간외 급락 여파",
+        "summary": "미국 반도체 주가가 급등했지만 코스피는 변동성을 보이며 약보합으로 시작했다. 마이크론의 시간외 급락이 국내 반도체 관련 종목에 영향을 미쳤다. 투자 심리는 여전히 신중한 상태다.",
+        "term_title": "반도체 주가 변동성",
+        "term_desc": "반도체 기업들의 실적·수요 전망에 따라 주가가 크게 오르내리는 현상이다. 마치 파도처럼 급격히 상승했다가 급락할 수 있어 위험 관리가 필수다.",
+        "invest_point": "미국 반도체 실적 발표와 공급망 이슈를 주시하고, 한국 반도체 기업의 수출 비중을 고려해 포트폴리오를 조정한다. 급락 시 방어적 섹터 비중을 늘리는 것이 유리할 수 있다.",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4TklpeUNkcDdxMGpLSEdQTm1iOEJ4cGxEdnN0SV9tNVRPanhNYXg2NzdDd0ttYkdSalk1ODA4S1JyM002Nk1JYzVaNFN6S3FfbWEyYU5EanRoa2hGR3ozMFZXaDFDV1lNMkF5Nmh1QlM?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "[ETF워치] 반도체 넘어 광통신·메모리까지...AI ETF가 휩쓴 한 주",
+        "summary": "AI 기술 활용을 목표로 하는 ETF가 반도체뿐 아니라 광통신·메모리까지 포괄한다. 최근 자금 유입이 급증해 해당 섹터 전반에 상승 모멘텀이 형성됐다. 투자자들의 관심이 확대되고 있다.",
+        "term_title": "AI ETF",
+        "term_desc": "인공지능 관련 기업에 투자하는 상장지수펀드(ETF)로, 여러 기업을 한 번에 사는 바구니와 같다. 기술 트렌드에 따라 빠르게 성장하지만, 섹터 집중 위험도 있다.",
+        "invest_point": "AI ETF는 고성장 기대감으로 매수세가 강하지만, 기술 주가 급락 시 손실 확대 위험이 있다. 포트폴리오 비중을 적절히 조절하고, 기본적인 AI 기업 실적을 검토한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Hc25Ea2Nrd0cyTkRRT0JCZWJCdlYzdUttdHRFcDNKeG9yOHFlSURmVG40ZnVIUC1FejZkSVExVmxITFhhSTRHMHR2eG5nRlRybDBGRUZpM1Nxc2lKM29nRDI1Y2lZNGtUT1E?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "headline": "글로벌 금리 상승과 AI·반도체 열풍이 시장 판도를 바꾸는 날",
     "items": [
