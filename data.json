@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-20",
+    "headline": "AI와 금리, 환율 변동이 투자 흐름을 재편하고 있다",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "윌리엄스 연은 총재, AI 수요와 물가 압력으로 추가 금리인상 가능성 언급",
+        "summary": "연방준비제도 총재는 AI 산업의 급성장과 물가 상승 압력이 여전히 강하다고 진단했다. 이로 인해 정책 입안자들이 금리 인상을 다시 고려할 수 있다고 밝혔다. 시장은 금리 사이클 연장 여부를 주시하고 있다.",
+        "term_title": "금리인상 사이클",
+        "term_desc": "금리인상 사이클은 중앙은행이 물가를 잡기 위해 연속적으로 금리를 올리는 과정을 말한다. 마치 물이 끓을 때 온도를 점점 올리는 것처럼, 물가가 뜨거워지면 금리를 올려서 식히려는 전략이다.",
+        "invest_point": "연방준비제도 선물과 장기채 금리 움직임을 체크하고, 금리 상승에 민감한 성장주와 부동산 관련 주식의 리스크를 관리한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51SlRjMGVGSXYzQVBEamlRcEZ2VlBBaHBTTHM4ZkNUNE4wa3p0NWQtOGtGeERwcmhmYkdCSTFKSHVaX3RvR3RoWTBXT3dqZENPcl9wbTExVWVrd9IBX0FVX3lxTE9mNEhsdTVCZlZYUGY0OXBDR3g2eHNfTERxWVBjenNKeW15VWZLUmJWRk8xVkV4MlQ3STVVVjFUemxjazQ2ZEZHb1NHYU9Sdlp3dEJVdW1zNk9QUGZVX1Jn"
+      },
+      {
+        "category": "거시경제",
+        "title": "원·달러 환율이 1300원대 중반으로 상승, 미국 물가와 엔화 흐름이 관건",
+        "summary": "원·달러 환율이 최근 급등해 1300원대 중반을 기록했다. 미국의 물가 동향과 엔화의 향방이 환율 변동성을 키우는 핵심 요인으로 작용하고 있다. 외환시장은 이 두 변수에 민감하게 반응하고 있다.",
+        "term_title": "환율 변동성",
+        "term_desc": "환율 변동성은 한 나라 통화와 다른 통화 사이의 가격이 얼마나 크게 오르내리는지를 나타낸다. 마치 파도처럼 높고 낮은 물결이 반복되는 모습으로, 무역 기업과 투자자에게 큰 영향을 미친다.",
+        "invest_point": "수출·수입 기업의 매출 변동을 예측하고, 원화 약세에 대비해 달러표시 자산이나 헤징 전략을 검토한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQ09yOE5xVkxadGNBZlZXSnRlcWJhXzVld3RaZ3hRcWZjTF9sYTRyTVVLZ05GemlhWDB0bUh1V3hUckx1N0dQS1dVZU9VVnZsS0FRWXlYMDMwbE9LQUdZVjdQLVBlekdKSll2Y3JQOEZ5QlJBTnJKblBVWmZLSk5fUw"
+      },
+      {
+        "category": "투자·산업",
+        "title": "앤트로픽 시가총액 2조 달러 돌파, AI 낙관 부활에 나스닥 주간 5.5% 상승",
+        "summary": "AI 스타트업 앤트로픽이 시가총액 2조 달러를 넘어섰으며, AI에 대한 시장 기대감이 회복되고 있다. 이 흐름에 힘입어 나스닥 지수가 주간 기준 5.5% 상승했다. 투자자들은 AI 기업에 대한 재진입을 검토하고 있다.",
+        "term_title": "AI 주식 버블",
+        "term_desc": "AI 주식 버블은 인공지능 기술에 대한 과도한 기대가 주가를 비정상적으로 끌어올리는 현상을 말한다. 마치 풍선에 공기를 너무 많이 넣어 터지는 것처럼, 기대가 현실보다 앞서면 급락 위험이 있다.",
+        "invest_point": "AI 분야 선도 기업의 실적과 성장성 지표를 살피고, 과열된 종목은 포트폴리오 비중을 조절한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vVkVmVFhNNlZvVkl0X0VVSkJSdG1LT0RLbTNYNjVNajUzcVVHUmo0ZnpOTGlfTmpDblVzRDhpYmxwV0JONElkV29XY1F5X2pDWlVrUzhYM1QxNmhvc0lPYU9VVQ"
+      },
+      {
+        "category": "투자·산업",
+        "title": "올해 신규 ETF 키워드 ‘국내·반도체’에서 ‘미국·채권혼합’으로 전환",
+        "summary": "2026년 신규 상장 ETF는 기존의 국내 반도체 중심에서 미국 채권을 혼합한 제품으로 흐름이 바뀌고 있다. 투자자들은 안전자산 비중을 늘리려는 움직임을 보이고 있다. 이 변화는 금리 전망과 연계돼 있다.",
+        "term_title": "채권혼합 ETF",
+        "term_desc": "채권혼합 ETF는 주식과 채권을 동시에 담고 있어 위험을 분산시키는 펀드다. 마치 과일 샐러드에 여러 과일을 섞어 맛을 균형 있게 만드는 것처럼, 수익과 안전을 동시에 추구한다.",
+        "invest_point": "채권비중이 높은 ETF를 통해 포트폴리오 방어력을 강화하고, 금리 변동에 따른 채권 가격 움직임을 모니터링한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMXd1TFRRNFI2YmJfeFJFLWZvZHAydEVWTldCQ1hxeWxBcnlnYUU2TkJsRXpwN2Y5dkVYRzR0YUdqVk9ndmNPTEh5eEs4aFUxMlpQVGgtY3BZNlHSAWBBVV95cUxOd25qM2VVTVZ5b3hPbE1uaTVZWmdicUhaaWlJeUQyNzFFNWhhMUxWOUFqYVE2X2xWTDdDcXA0bFpqLXlhSzlTM0d2RXVHVGZtcFJMSGhGYjlhUFlUNzJPeW0"
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "headline": "글로벌 경기 불확실성 속, 부채·금리 상승과 반도체·AI 투자 흐름이 교차한다",
     "items": [
