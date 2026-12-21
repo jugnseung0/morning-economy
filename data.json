@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-22",
+    "headline": "미 10년물 금리 5% 회복과 AI 칩 수출통제 강화 속, 글로벌 증시의 변동성 확대와 한국 바이오·반도체의 차별화",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "미 10년물 국채금리 5% 회복, 금값 3주 만에 최저",
+        "summary": "미국 10년물 국채금리가 5%를 다시 상회하며 시장 내 고금리 부담이 커지고 있다. 이에 따라 안전자산인 금값은 3주 만에 최저 수준으로 하락했다. 한은은 내년 미국 경제가 2%대 성장을 보일 것으로 전망하면서도 금리인상 지속을 변수로 꼽았다.",
+        "term_title": "베어 플랫 (Bear Flattening)",
+        "term_desc": "채권 시장에서 장단기 금리 차가 좁혀지는 현상을 말한다. 마치 곰이 평평한 지형을 만드는 것처럼 금리 곡선이 평탄해진다. 이는 시장이 장기적인 경기 침체보다는 단기적인 금리 인상 압력을 더 크게 느끼고 있음을 시사한다.",
+        "invest_point": "고금리 지속은 주식 시장의 밸류에이션(가치평가)을 압박하는 요인으로 작용할 수 있다. 금리 민감도가 높은 성장주보다는 현금흐름이 안정적인 가치주나 채권 비중 조절을 고려해야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tTWZhY2QxU0lnM21OWXh0TkRreGgyeVI0Y1dSQTNMaTJEakZfR1RXbDNSMXhNLUdSdlRPZW4tQ3NxMTlIMWRxd2EwNE42RmIwdGNsaGk2djBkTjBrbUlrOU1mVVZ1TkcyMXViT2thYmw5dw?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "美 하원, AI 칩 수출통제 강화법 만장일치 통과",
+        "summary": "미국 하원이 AI 칩 수출통제를 강화하는 법안을 만장일치로 통과시켰다. 현재 트럼프 대통령의 서명만 남은 상태다. 이는 글로벌 반도체 공급망에 새로운 규제를 추가하며 기술 패권 경쟁을 심화시킬 전망이다.",
+        "term_title": "수출통제 (Export Control)",
+        "term_desc": "특정 국가나 기업으로의 기술, 장비, 소프트웨어 수출을 제한하는 정부의 정책이다. 마치 '특정 가게에만 팔 수 있는 비밀 레시피'를 다른 가게에 넘기지 못하게 하는 것과 같다. 이는 국가 안보와 기술 우위를 지키기 위한 수단이다.",
+        "invest_point": "반도체 장비 및 소재 기업들의 매출 구조에 직접적인 영향을 미칠 수 있다. 규제 대상이 아닌 대체 시장(예: 동남아, 중동)으로의 수출 비중이 높은 기업이나, 자체 기술 내재화율이 높은 기업에 주목할 필요가 있다.",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84cUNjaDNkRl8waURuN2RyX1dibGFiQ0p0bG9FMHI2WTl0MnFWNXhLWWpUdTRZaGZNMDBfQ2tjaHlhVDdzWEVCTHBkY1ptNWFnY2RPbjB5SFVqb184cnBFcHZYRXB5VGJ0S2VoTnFxQzY?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "K-바이오 기술수출 22조 시대, 알테오젠·한미약품 쌍끌이",
+        "summary": "국내 바이오 산업의 기술수출 규모가 22조 원 시대에 진입했다. 알테오젠과 한미약품이 이 같은 성장을 주도하고 있다. 글로벌 제약사들이 한국 바이오 기술에 대한 신뢰를 높이며 라이선스 아웃 계약이 증가하고 있다.",
+        "term_title": "라이선스 아웃 (License Out)",
+        "term_desc": "자사가 개발한 기술이나 약물의 권리를 해외 기업에 판매하거나 사용권을 넘기는 것을 말한다. 마치 '내가 만든 게임 캐릭터의 해외 판매권을 다른 회사에 넘기는 것'과 같다. 초기 개발 비용 회수와 안정적인 수익 확보에 유리하다.",
+        "invest_point": "단기적인 주가 변동보다는 장기적인 기술력 검증과 계약 규모가 중요하다. 기술수출 계약의 마일스톤(단계별 성과금) 수령 시점과 실제 매출 전환 가능성을 체크해야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE02eWRZWEV0QkNHN250VURyVmlKY1hPb2wwLVV3em91cTBlQXk2aGV5NzNFdXBMcmF2ZXp3TDBUaC1uZmFoVTVUSmFGT2lmYlJK?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "코스피 5300 코앞, 산타랠리 시작됐나",
+        "summary": "삼성전자와 현대차 등 대형주가 강세를 보이며 코스피 지수가 5300선에 근접했다. 연말 특유의 '산타랠리'가 시작되었는지에 대한 관심이 높아지고 있다. 다만, 일부 전문가들은 내년 증시 변동성을 경고하며 신중한 접근을 권고했다.",
+        "term_title": "산타랠리 (Santa Rally)",
+        "term_desc": "연말(보통 12월 말부터 1월 초)에 주식 시장이 상승하는 현상을 말한다. 마치 산타클로스가 선물(상승)을 가져다주는 것처럼, 연말 자금 유입과 낙관적인 심리가 작용한다. 하지만 매년 반드시 일어나는 법칙은 아니다.",
+        "invest_point": "연말 랠리는 단기적인 모멘텀일 수 있으므로, 추격 매수보다는 분할 매수 전략을 사용하는 것이 좋다. 내년 거시경제 변수(금리, 지정학)에 대비해 현금 비중을 일부 확보해 두는 것이 안전하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kSDY1VkVRNnBCOHk3LXNDdW9QSTV5c19RY1F1aWs3aXB5cHc5T1dCamU1QzNOTUFFeDJib1BoSkxMdkVXY0UtZEpsaWNIYU94NHEwZG1ibnVsSGQwVnE2UHdnMmlRbElj0gFuQVVfeXFMTVRueDVzUUg1cU9OLW5KeUYwcEM4b3k3TGR6Y004dXZIV1Ayb2tORFZyRHVzTXA3MkFyR3BxWmsxNzVNUThHeUVuanM5b0sxb0lWXzlVRHVJeWpyd0thRGI4ZzZXOWR1Y09paUN2aFE?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "headline": "이 대통령, ‘청와대 세종 안가나’ SNS 글에 “임기 내 옮길 것” - 한겨레",
     "items": [
