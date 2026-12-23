@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-24",
+    "headline": "글로벌 무역·금리 흐름과 첨단·신용 이슈가 오늘 시장을 좌우한다",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "[속보] 미 재무 \"중국과 무역휴전 내년 7월 10일까지 6개월 연장 합의\"",
+        "summary": "미국 재무부가 중국과의 무역휴전을 6개월 연장하기로 합의했다. 이번 연장은 양국 간 관세·수출 규제 압박을 완화한다는 기대를 낳는다. 그러나 협상 여지는 남아 있어 변동성이 지속될 전망이다.",
+        "term_title": "무역휴전",
+        "term_desc": "두 나라가 무역 분쟁을 일시적으로 멈추는 협정으로, 마치 교통 신호가 빨간불에서 초록불로 바뀌는 순간과 같다. 이때는 물류와 기업 실적이 잠시 회복될 수 있다.",
+        "invest_point": "수출 중심 기업과 원자재 가격이 상승 압력을 받을 수 있다. 투자자는 무역 관련 주식의 단기 반등과 동시에 정책 변화 위험을 주시해야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1iWGNWaU5ObGNld0FFQjlaNXNiRDJyQ2xUMzZXOE5JLTBzRXZxUmRxVk5CcXFSZ004UVlvbUVWZVItVmZUNmxQR2l1VWZKSUxybVRGc2hORURtSkdfSGxCVngwZFJydElFODBYazdkcnpmNEZoN1HSAXZBVV95cUxPSHpsaVhoZXd6cTJoeDJiTW9MTVhERm16dWstTFNGNzFDREFucG1pRXE1Q29NZmNBVnVSQUtqYU5sdXRtM2hGSUNja0ZVaVhPdHZHQTR5d0JPZmtoRTRwamJtNEk4bDZReVJweENZT28yLS1nYXl3?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "[국제 경제 흐름 읽기] 美연준, 가속화 물가추세에 내년초 두차례 추가 금리인상 부각",
+        "summary": "연준이 물가 상승세가 가속화되면서 1월에 금리를 추가 인상할 가능성을 높였다. 전문가들은 연내 두 차례 더 인상될 수도 있다고 전망한다. 이는 글로벌 채권·달러 시장에 압력을 가한다.",
+        "term_title": "연준 금리인상",
+        "term_desc": "연방준비제도가 기준금리를 올리는 것으로, 마치 물가를 억제하기 위해 물을 끓는 냄비에 뚜껑을 더 단단히 닫는 행위와 같다. 금리가 오르면 차입 비용이 상승한다.",
+        "invest_point": "채권 가격은 하락하고 달러 강세가 이어질 가능성이 크다. 투자자는 금리 민감 주식과 채권 포트폴리오 비중을 재조정하고, 달러 기반 자산을 검토해야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGZ3FJX09lcGdEV2cwblZieGROWkdCS1pLajljdHV5NDdIdm9RSjJnaHJ4cHJpdVU5aTdiTGRWNmlZODdxLWZnWU5YWFBKNV96d0NodXI5ZktWYkRnU3Fj?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "스페이스X, '더블 캐치' 성공에 월가 호평 잇따라",
+        "summary": "스페이스X가 재사용 로켓 착륙 기술 '더블 캐치'에 성공했다. 이 기술은 발사 비용을 크게 낮출 것으로 기대된다. 월가에서는 기업가치 상승과 우주 산업 투자 확대를 기대하고 있다.",
+        "term_title": "재사용 로켓",
+        "term_desc": "한 번 사용한 로켓을 다시 회수해 재활용하는 것으로, 비행기 엔진을 다시 쓰는 것과 비슷하다. 비용 절감과 발사 빈도 증가가 핵심 장점이다.",
+        "invest_point": "우주 발사 서비스와 관련 부품 공급업체 주가가 상승할 가능성이 있다. 투자자는 스페이스X와 협력사, 그리고 우주 인프라 ETF를 검토해볼 만하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44RENIOUZzQWh6djNtaWV3SE8wdnItX0VWUWl4dWxpSUdYb2xkRHBhTnU1SFJnU2ZiMDlpYm9xRENZYnhjSVhTV24wMjZna1kxcVpDaC0wQXBRZHgxM0FhMDk0bDQ1enBXVFVRbllYWTDSAXRBVV95cUxNT2JFNnRkSmYzUWNKdk84MkdYYms5LUJoMlRuUl9fNjdNcHNLeklhLXEtTjIyaTFtYzYzRVA5eUNlTmM5c1BmcmpKNDlKcjV6X0dsbnF5Wmt6WGtaZ3hMb2xiSWlaclNqX0VhYTF1UjJRYnhOag?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "뉴욕증시, 기술주 강세에 반등…엔비디아 4%↑·앤트로픽 11%↑(종합)",
+        "summary": "미국 증시가 기술주 중심으로 급등했다. 엔비디아와 인공지능 기업 앤트로픽이 각각 4%와 11% 상승했다. 반도체·AI 섹터에 대한 기대감이 시장을 견인하고 있다.",
+        "term_title": "AI·반도체 사이클",
+        "term_desc": "인공지능과 반도체 수요가 급증하면서 관련 기업 실적이 크게 늘어나는 현상이다. 마치 여름철 에어컨 수요가 급증하는 것처럼 특정 기술에 대한 수요가 폭발한다.",
+        "invest_point": "AI와 반도체 관련 주식 및 ETF가 단기 상승 모멘텀을 보이고 있다. 투자자는 과열 위험을 감안해 수익 실현 전략과 포트폴리오 다변화를 고려해야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40N2thQ0k3T1FlMWNHMVZHbFlVMHB1T0ZvaFJYdW1RTnlkbUtwR1Nzb3lzVGF0YTBOWUFHTG1MZ1E3dTE0Ui15NFo4U3JUM2FrcFpmYnQ5d3J2SjjSAWBBVV95cUxNMHo1V2xYWHY3Y2w2czJMaEVPRDEzR2VrNE5MalFZRnJ5NkhzMUt0OWIzc0tSOXpsd0g3Vkh3Y29BNGtFU25rbmpzcXpZZzhEWGkwRjZyMnliOUo0Tzd2NHc?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "headline": "글로벌 규제와 환율 변동이 시장 흐름을 좌우한다",
     "items": [
