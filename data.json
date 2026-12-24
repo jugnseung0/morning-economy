@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-25",
+    "headline": "미중 무역 휴전 연장 기대 속 뉴욕증시 '산타랠리' 기대감 고조, 국내는 국민연금 기금 운용과 부동산 조정 국면 맞물려",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "미·중 무역 휴전 가까스로 연장, 수출통제 갈등 속 '6개월의 평화' 지속 여부 주목",
+        "summary": "미국과 중국이 무역 휴전을 가까스로 연장하며 6개월간의 평화 유지 가능성이 높아졌다. 그러나 수출통제 관련 갈등이 여전히 남아 있어 긴장감이 지속되고 있다. 이 불확실성은 글로벌 공급망과 시장 심리에 영향을 미칠 수 있다.",
+        "term_title": "무역 휴전 (Trade Truce)",
+        "term_desc": "두 나라가 서로에게 부과하던 관세나 제재를 잠시 멈추고 협상을 이어가는 상태를 말한다. 마치 싸우던 친구들이 '잠깐 싸움을 멈추고 대화하자'고 합의한 것과 같다. 이 기간 동안 시장에서는 안도감이 퍼지며 위험자산 선호도가 높아지는 경향이 있다.",
+        "invest_point": "미중 갈등 완화 기대감으로 글로벌 주식시장, 특히 기술주와 수출주에 긍정적 영향을 줄 수 있다. 다만 휴전 연장 기간이 짧아 재발 가능성에 대비한 분산 투자가 필요하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nTWVnMDB3RjlVX1ZUTzBCYmJRTGVoVHA4NGUwYlVJMzN6WDYwMl9NbXhJdUZnQzAxdFh1WXk2bWxPaHhtYWs5VUF3cGU1d3Vnczk2d2FGUFJ1d9IBX0FVX3lxTE9Rem9xODFNcUx3ZjNIc3VWZGd3V19FcXhGS3hRUzVRNy1pZ1JjRXhtVXkydW8xN0p5MmQ1V3pCejVhZHNVZTZMYkJXbXVBTGNxMjd0M0o2QVlCWmtKcW5n?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "뉴욕증시 3대 지수 일제히 상승, '산타랠리' 기대감 속 반도체주 제외 강세",
+        "summary": "연말 특유의 '산타랠리' 기대감으로 뉴욕증시 3대 지수가 동반 상승 마감했다. 다만 반도체주는 상승폭을 반납하며 혼조세를 보였다. 미중 무역 휴전 연장 소식이 시장 심리를 안정시키는 데 기여했다.",
+        "term_title": "산타랠리 (Santa Rally)",
+        "term_desc": "크리스마스 전후로 주식시장이 상승하는 현상을 말한다. 연말에 기관 투자자들이 포트폴리오를 정리하거나 개인 투자자들이 선물로 주식을 사들이는 경향이 있기 때문이다. 마치 연말 쇼핑 시즌처럼 시장이 활기를 띠는 시기라고 비유할 수 있다.",
+        "invest_point": "연말 랠리 기대감으로 단기적으로 주식시장에 유리한 환경이 조성된다. 하지만 반도체 등 특정 섹터의 변동성을 주의 깊게 관찰해야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUMlF3MjJiZUxqc2JDMmZoRnJkejJqRVEtNmRzX3BkQWF5ZW5IRGxFbzNod1M3RG5sWlliMDFPN21CMUJkamNEenVxcW40UXQybkl4eFR1NkFsekXSAWBBVV95cUxNeEY0aE5LcXc5RGpDck4wREhlSnFGb3Axdk9ENEd3cFRST1RzUnpRQjFkZHN2alhhTEVDVURDZC1kT1FiRldoMG5HX3h3RnJ6c0htRm9DcWNLd3pwbGlRYm4?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "국민연금 '피같은 노후자금' 108조 날아간 위기, 기금 운용 전략 결단 내리다",
+        "summary": "국민연금 기금이 108조 원 규모의 손실을 입으며 노후자금 고갈 우려가 커지고 있다. 이에 따라 국민연금은 기금 운용 전략에 대한 중대한 결정을 내렸다. 장기적 수익률 확보를 위한 포트폴리오 조정과 리스크 관리 강화가 핵심이다.",
+        "term_title": "기금 운용 (Fund Management)",
+        "term_desc": "거액의 돈을 어떻게 투자하고 관리할지 결정하는 과정을 말한다. 마치 큰 가계의 재정을 관리하듯, 위험을 줄이면서도 돈을 불려야 한다. 국민연금은 수조 원 단위의 돈을 운용하므로 작은 결정도 사회 전체에 큰 영향을 미친다.",
+        "invest_point": "국민연금의 운용 전략 변화는 국내 주식시장과 채권시장에 큰 영향을 미친다. 연기금의 매수/매도 동향을 주시하며 시장 흐름을 파악해야 한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkS0dGWXVUNVRzelV4TFpyYVFBYnZJb0ZkdWFRekJwZTh3eUNCQ29WNkIzQ2dLdGUxUmUzQkRkaUp6UmdPOFI3Y2dmd0V3Y3NqaTExbmxvZlpnQQ?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "현대차, '아틀라스'로 로봇 리더십 각인... 자동차·로봇 선두 경쟁 본격화",
+        "summary": "현대차가 휴머노이드 로봇 '아틀라스'를 통해 로봇 산업에서의 리더십을 확립하고 있다. 자동차 제조 노하우를 로봇 기술에 접목해 새로운 성장 동력을 확보하려는 전략이다. 이는 제조업 전반의 자동화 및 AI 융합 트렌드를 반영한다.",
+        "term_title": "휴머노이드 로봇 (Humanoid Robot)",
+        "term_desc": "사람의 형태를 가진 로봇을 말한다. 사람의 손과 발, 얼굴을 닮아 있어 사람이 일하는 환경에서 바로 활용할 수 있다는 장점이 있다. 마치 '로봇 노동자'라고 생각하면 이해하기 쉽다. 제조업과 서비스업에서 인력 부족 문제를 해결할 핵심 기술로 주목받고 있다.",
+        "invest_point": "로봇 및 AI 관련 부품, 소프트웨어 기업에 대한 투자 관심이 높아질 수 있다. 현대차 그룹의 로봇 사업 확장 여부에 따라 관련 공급망 기업들의 주가 변동성이 커질 수 있다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mY3I4ZWl3eUxHd2d4MHQ1NnVqbGFQN05qczlKS2x2T3ZKU2xYaVNBeV9BcTlWUkdrUmRnbEJWbDNLS3RINEw3elBTT3RscHBJN3FvWXhR?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-24",
     "headline": "글로벌 무역·금리 흐름과 첨단·신용 이슈가 오늘 시장을 좌우한다",
     "items": [
