@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-26",
+    "headline": "금리 인상과 반도체 물가 상승이 투자 심리를 흔들고, AI·반도체 기업들의 성장 기대가 시장을 양분한다",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "금리 2~3회 인상 전망…최고 4% 갈 수도",
+        "summary": "한국은행이 금리를 연 2~3회 추가 인상할 가능성을 제시했다. 최종 금리는 4%까지 상승할 수 있다. 금리 상승은 대출·주택시장에 압박을 가한다.",
+        "term_title": "기준금리",
+        "term_desc": "중앙은행이 정하는 금리로, 은행 대출·예금 금리의 기준이 된다. 마치 물의 흐름을 조절하는 댐의 수위와 같다.",
+        "invest_point": "금리 상승은 채권 가격을 떨어뜨리고, 고배당 주식·부동산 관련 주식에 부담을 준다. 변동성 확대에 대비해 금리 민감 섹터 비중을 조정한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB1TU95QlhORUFLdnZVU2hVT09hcmNaQWpFQk5yUWpNaTh1LVlQZnlnbXItdm1PdmVRNGN1THluTjdxRjhVUFlWcjI5WWZ6c05VWnNHYnZn?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "물가 높이는 반도체, 전 세계 금리 변수로 부상",
+        "summary": "반도체 가격 상승이 전 세계 물가 상승 압력으로 작용하고 있다. 동시에 각국의 금리 정책이 물가와 성장 사이에서 교차한다. 이 복합 요인은 투자 환경을 불안정하게 만든다.",
+        "term_title": "인플레이션",
+        "term_desc": "상품·서비스 가격이 전반적으로 오르는 현상으로, 구매력 감소를 의미한다. 마치 물이 끓어오르는 듯히 물가가 끊임없이 올라가는 상황이다.",
+        "invest_point": "반도체 관련 주식은 가격 상승으로 매출이 늘지만, 물가 상승은 소비 심리를 위축시켜 경기 전반에 부담을 준다. 금리 변동과 반도체 수요를 동시에 모니터링한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQzZEZTl4TXM0ZU0ydl8xSU1pWWMyTEdKSGwzSWxHbC00b1BreFFPdlhoUkN5N3I0bVJJblRjQkdFSmJzS2hqTnowVkZtZFBfMWtjejZrYXQyWEhENmpyOFJNcTdDaWwzdVBwR1g3aWJCODgtOWItOEVoWDk0ellQcnIwc2NWUdIBmgFBVV95cUxPNVBZZHp1dmVRVjJKMVRhUVR4N3RiMm5LTFM0cWU1VDNLVnA3UDZLbWJxanZoaVVmdWRoY19DbjE2cWMyZUpHUTVUSk9wZjl4UFlndkVGaVZ0RFc2UWhoLWdwdTZUSVh5QWdQZVFkamJBUEFSUkZWSGpGMVFkRUV0bEMyNkxZRjNvZVBwSzVwaHRNZm5HalBXZl9n?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "삼성전자만 오른 줄 알았는데…시총 52조 불어난 '이 회사'",
+        "summary": "한 기업이 최근 실적 호조와 투자 확대로 시가총액을 52조 원까지 끌어올렸다. 주가 상승은 기술주 전반에 긍정적 신호를 주고 있다. 투자자들은 해당 기업의 성장 동력을 주목하고 있다.",
+        "term_title": "시가총액",
+        "term_desc": "기업의 전체 주식 가치를 합산한 금액으로, 기업 규모를 가늠하는 척도다. 마치 한 도시의 전체 부동산 가치를 합친 것과 같다.",
+        "invest_point": "시가총액 급증은 시장 신뢰가 높아졌음을 의미하지만, 과열 위험도 있다. 기업의 실적 지속 가능성과 경쟁 구도를 함께 검토한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9aZEprbVYydmJiQTVPUlZydU9XMjlNUmItMFo2TVNkdEVRUDFJc1JyT2FKbk9ZaU0wQkJfWmtZSWZrYkhPWEw3WFpMMnVfTGt3bzF0WVNoLVlhQQ?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "5만선 다시 넘보는 대만 증시…2027년 기회는 AI 서버 세대교체에",
+        "summary": "대만 증시가 AI 서버 교체 수요에 힘입어 급등을 기대하고 있다. 2027년을 목표로 AI 연산용 고성능 서버 수요가 급증할 전망이다. 관련 기업들의 주가 상승이 예상된다.",
+        "term_title": "AI 서버",
+        "term_desc": "인공지능 연산을 전담하는 고성능 컴퓨터 장비로, 데이터 처리 속도가 일반 서버보다 수십 배 빠르다. 마치 고속도로에 새로 만든 초고속 차선과 같다.",
+        "invest_point": "AI 서버 제조·부품 기업은 매출 성장 모멘텀을 얻을 가능성이 크다. 공급망 안정성과 기술 경쟁력을 체크한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tenVXQ1V4RVZlTUxqWkZMVnpNMldrenZsV25rUzJ6QlFiejRQd01iNENRWGVULUtFZEZOOE53WWxjaGFFTmdVUjZkY1VUVk0tNWtCOHJQOE1oVzQ?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-25",
     "headline": "미중 무역 휴전 연장 기대 속 뉴욕증시 '산타랠리' 기대감 고조, 국내는 국민연금 기금 운용과 부동산 조정 국면 맞물려",
     "items": [
