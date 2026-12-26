@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-27",
+    "headline": "글로벌 금리·환율 압력과 AI·바이오 주식 변동이 오늘 시장을 주도한다",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "한미 금리 상승과 원·달러 환율 전망",
+        "summary": "미국과 한국의 기준금리가 추가로 오를 전망이다. 금리 상승은 원화 약세를 부추겨 환율이 1,300원대 초반으로 상승할 가능성을 높인다. 투자자들은 금리와 환율 움직임을 동시에 주시해야 한다.",
+        "term_title": "금리 인상 사이클",
+        "term_desc": "중앙은행이 물가를 잡기 위해 금리를 단계적으로 올리는 과정을 말한다. 마치 물이 끓을 때 온도를 서서히 높이는 것처럼, 금리도 점진적으로 상승한다.",
+        "invest_point": "금리 상승은 채권 가격을 떨어뜨리고, 원화 약세는 수입 기업에 부담을 주지만 수출 기업에는 이익이 될 수 있다. 포트폴리오에서 금리 민감 자산과 환위험을 관리하는 것이 핵심이다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsTHh2QjQ4QmVZcWtvX2J1MllnMk1uZjRvYXd3SzhEUmUzZWxYUlJueHEwX2xfYkIyUzZ2U3pNVk4xZ0tGZjNvaFUwOXNiZjgtLXM0WFAxQmRWOVHSAWBBVV95cUxNNkJQd0Q4N3NjUnkwenFBbTJvWmoxZVlZWVBqTF9vdlpCalh3Qno5NHpweGhfY0VpQzgxZlR3ZUI2ZWRJeVZETV94ZGc1aExyd1lmbWNUUXQ1VkI4Tjh4TlQ"
+      },
+      {
+        "category": "거시경제",
+        "title": "AI와 금리 변수에 따른 한국 경제 성장 전망",
+        "summary": "전문가들은 AI 기술 확산과 금리 변동을 주요 성장 동력으로 꼽는다. 예상 성장률은 3%대 중반에서 4%까지 다양하게 제시된다. 그러나 금리 상승이 소비와 투자에 제동을 걸 수 있다.",
+        "term_title": "GDP 성장률",
+        "term_desc": "한 나라가 일정 기간 동안 생산한 재화와 서비스의 총 가치를 백분율로 나타낸 지표다. 경제가 얼마나 빠르게 커지는지를 보여주는 온도계와 같다.",
+        "invest_point": "AI 관련 기업은 성장 기대감으로 매수세가 이어질 수 있지만, 금리 상승은 고정수익 자산에 압력을 가한다. 섹터별 리스크와 기대 수익을 균형 있게 배분하는 것이 좋다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1xd1ZiSkltZDJjYjVtbnRncE1tOV8xM3lzWDJYSnY0eU95Zk1STFhKUW9JZTl3cEJFVGd4eWhNeVMwNGdlcF9BZmhzVTgyUG9zUFlRbFlOSHNjUTdYUk0xbGNQY2lMbFVGV3c"
+      },
+      {
+        "category": "투자·산업",
+        "title": "미국 반도체 수출 규제와 AI 격차",
+        "summary": "미국이 첨단 반도체 수출을 제한하면서 AI 칩 공급에 제약이 생겼다. 이는 중국과 같은 경쟁국이 AI 개발 속도를 늦추게 할 수 있다. 반도체 기업들의 주가와 투자 흐름에 직접적인 영향을 미친다.",
+        "term_title": "수출 규제",
+        "term_desc": "정부가 특정 제품이나 기술의 해외 판매를 제한하는 정책이다. 마치 도로에 차단기를 설치해 특정 차량만 통과하도록 하는 것과 같다.",
+        "invest_point": "규제 대상 기업은 매출 감소 위험이 있지만, 대체 공급망을 구축하는 기업은 기회가 될 수 있다. 규제 소식에 민감한 반도체 주식과 관련 ETF를 주시하라.",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YNjZkZExpY2o5eV9JUWZvemJuMy15QjhrWlFaYU5CX0FUSjNhU2VTY1Q0c3NxVUNKQUhicXlFSFJQXzd5MThodnhTbWdrLXZUME1pcnh1cGUtc2tXU00yMHEwY2o1NVJlWERGa0hUWXI"
+      },
+      {
+        "category": "투자·산업",
+        "title": "모더나 급등·BYD 급락, 바이오·전기차 섹터 변동",
+        "summary": "모더나 주가가 급등하면서 바이오 섹터에 활기가 돌았다. 반면 BYD는 급락해 전기차 관련 주식에 조정 압력이 나타났다. 투자자들은 섹터 간 흐름을 빠르게 파악해야 한다.",
+        "term_title": "주가 급등·급락",
+        "term_desc": "주가가 짧은 시간에 크게 오르거나 내리는 현상을 말한다. 마치 롤러코스터가 급격히 상승했다가 급강하하는 것과 같다.",
+        "invest_point": "급등 종목은 과열 위험이 있어 손절 라인을 설정하고, 급락 종목은 저가 매수 기회로 활용할 수 있다. 섹터별 펀더멘털을 검토해 리스크를 관리하라.",
+        "source_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV2lCWWVXM2tzLW56a05mdTFwSk1wV3oyQUwyOEtXb0FVVXc4bnctZ1hWalplNXVMT2dlUG9kRlprWmR1YjJibWlxUUViUEljYk9CR1N2Nng0OUNDeWZFeGQ0RnRQRXg0bXlpWmdneC1UYWpqcG81VTBwdk44RWxaWEtvcHFqY1RjNXZXMHNTekFwWnM2dTlBMTdFRDBVd9IBsgFBVV95cUxNRU0zSzFWSHBkZ3BYQTF4WkJ0YmxuWU"
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "headline": "금리 인상과 반도체 물가 상승이 투자 심리를 흔들고, AI·반도체 기업들의 성장 기대가 시장을 양분한다",
     "items": [
