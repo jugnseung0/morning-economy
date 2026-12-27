@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-28",
+    "headline": "오늘 경제는 금리 상승과 기업심리 위축이 투자 분위기를 흔들고, AI 메모리 혁신이 새로운 기회를 만들고 있다",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "연말 특수 끝나자 기업경기 다시 위축…한경협 1월 BSI 95.9",
+        "summary": "연말 특수 정책이 종료되면서 기업경기선행지수(BSI)가 95.9로 하락했다. 이는 경기 둔화를 시사한다. 투자자들은 기업 실적 악화 위험을 주시해야 한다.",
+        "term_title": "BSI (기업경기선행지수)",
+        "term_desc": "BSI는 기업들의 주문·생산·고용 전망을 미리 보여주는 건강 검진표와 같다. 수치가 낮을수록 경기 회복이 늦어질 가능성이 높다.",
+        "invest_point": "경기 위축은 주식시장의 전반적 약세를 유발할 수 있다. 방어적 섹터와 배당주에 포트폴리오 비중을 늘리는 것이 안전하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LY0JMT21WdEs2QkZ3VzdfdUMzYS1YdU5NRnR4TGcxT2I1UFFOelo1clpWX1VHUFZRVVhqZVpNNU1LczJBRW4xQ2NtR2ticUZNT2tteVN1VGw1Mkt1T3VBeDB3U1Y5TjJTcG1XbFY2Zl95c00?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "한은 기준금리 0.75%P 올려… 자영업자 연이자 5.8조 증가",
+        "summary": "한국은행이 기준금리를 0.75%포인트 인상했다. 그 결과 자영업자들의 연간 이자 부담이 5.8조 원 늘었다. 대출 비용 상승이 소비와 투자에 압력을 가한다.",
+        "term_title": "기준금리",
+        "term_desc": "기준금리는 모든 은행 대출·예금 금리의 기준이 되는 눈금이다. 금리가 오르면 돈을 빌리는 비용도 같이 올라간다.",
+        "invest_point": "금리 상승은 금융·부동산 등 금리 민감 섹터에 부정적 영향을 미친다. 배당주와 필수소비재 같은 방어적 자산을 검토해라.",
+        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBuYy1JbUloaVVsMWlHZjdkUnpCWWJVX3FtVVpyME9ZMW5XLUtnY192Wnl1YzdHUVdKZ0Ric3ppSlo3aGVYdHduOGdIRWRlUkJiV2N4MEhROHd3empXOFhTRXk5ZHBmTmIxV0hrN1RtbjRKUGU2UmfSAWZBVV95cUxNUXVNdEllNDZpWkoxT1VkakljSDMteFlUQ0pBWExsMVBMY0hYdGd6MjMxWkw5VnhGcTVGQmZ4MFptMjV0d1A2MXBRT3B6OWZnR2NNYlZIOTNhZ1F0Z1prc1J1aFRELWc?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "‘업계 최초’ HBM4E 양산…SK하닉, AI 메모리 경쟁 선두",
+        "summary": "SK하이닉스가 차세대 고대역폭 메모리 HBM4E 양산에 성공했다. AI 연산에 최적화된 메모리로 데이터 처리 속도가 크게 향상된다. 이는 AI 반도체 시장에서 경쟁 우위를 확보한다는 의미다.",
+        "term_title": "HBM (고대역폭 메모리)",
+        "term_desc": "HBM은 마치 고속 고속도로와 같은 메모리로, 데이터가 빠르게 오고 가게 해준다. AI와 고성능 컴퓨팅에 필수적인 부품이다.",
+        "invest_point": "AI 메모리 수요 확대는 메모리·반도체 기업의 성장 동력이 된다. SK하이닉스와 관련 장비·소재 업체에 주목하라.",
+        "source_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4wVG9IVE9FZ2dLR0YzTkpyVWF3ancyREVjeE5KeGMyMm92M09sMzB5OXVhQmFWYXVMOVZzMUdHNHJ3Wldnd05HdGhBTURxcmJoQl9FNg?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "1180억弗 보증한도…엔비디아 강등에 AI 금융도 경고등",
+        "summary": "프랑스 정부가 AI 프로젝트에 대한 보증한도를 1180억 유로로 제한했다. 엔비디아가 신용강등을 받으며 AI 관련 금융지원에 경고가 울렸다. 투자자들은 AI 기업들의 자금 조달 환경이 불안정해질 수 있음을 인식해야 한다.",
+        "term_title": "신용보증한도",
+        "term_desc": "신용보증한도는 대출기관이 빌려줄 수 있는 최대 보증액이다. 마치 보험 한도처럼, 한도를 초과하면 추가 보증을 받기 어려워진다.",
+        "invest_point": "AI 기업들의 자금 조달 비용이 상승하면 주가 변동성이 커질 수 있다. 포트폴리오에 리스크 관리용 현금 비중을 늘리거나, 대형 AI 기업에 집중하는 전략을 재검토하라.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBIODQxUlM1dUdaSkJYd2U3SENlUmoxeC1GQ191UjNDNTlfdndwY2V3c251QkdiX3NPaDc4bVdnVlkxZFJ4TWF6My1laWZSbXExdnl3X1lad2lJQQ?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-27",
     "headline": "글로벌 금리·환율 압력과 AI·바이오 주식 변동이 오늘 시장을 주도한다",
     "items": [
