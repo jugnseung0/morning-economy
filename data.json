@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-29",
+    "headline": "기업심리 위축과 원자재 변동, 로봇·AI칩 주가가 시장을 흔든다",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "기업심리 두 달째 하락…내년 1월 전망도 냉각",
+        "summary": "기업심리가 연속으로 하락하고 투자자들의 다음 달 전망이 차갑게 변했습니다. 위험 회피 성향이 강화되면서 주식 시장 전반에 방어적 움직임이 늘어나고 있습니다.",
+        "term_title": "기업심리",
+        "term_desc": "기업심리는 기업과 투자자들의 전반적인 분위기를 말합니다. 마치 날씨가 흐려지면 사람들은 우산을 챙기듯, 심리가 어두워지면 자금 흐름도 조심스러워집니다.",
+        "invest_point": "리스크 회피가 강해지면 방어주와 현금 비중이 늘어나고, 성장주는 압박을 받을 수 있습니다. 포트폴리오에서 변동성 완화 전략을 검토해 보세요.",
+        "source_url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5fbXUtbXNhN3hsX0pQM2JoSVhBZTYydVRldEhjSHVMYTJvcTBOMEZBdWhqRGliZU9QYkJKYWFuOS14Yk5UcXBqS3VnWWFlbzQ2Qnd5bzJTdHlnTHNXY3dRWVk1R0NsRnRMWG91a3pDNmg?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "국제유가, 미국의 쿠바 공격에도 시선은 이란에‥WTI 1.3%↓",
+        "summary": "미국의 쿠바 공습에도 원유 시장은 이란 쪽으로 시선을 돌리며 WTI 가격이 1.3% 하락했습니다. 지정학적 리스크 재편이 원유 공급 전망에 변동성을 키우고 있습니다.",
+        "term_title": "원유 가격 변동",
+        "term_desc": "원유 가격 변동은 전 세계 에너지 비용과 인플레이션에 직접적인 영향을 미칩니다. 마치 물값이 오르면 생활비 전체가 올라가듯, 원유가 오르면 여러 산업 비용이 상승합니다.",
+        "invest_point": "에너지 관련 주와 인플레이션 연동 채권에 주목할 필요가 있습니다. 동시에 원유 가격 급락에 대비해 포트폴리오의 섹터 비중을 재조정하세요.",
+        "source_url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLR0pqWFQ1UElyLVNUWGp2MnFjU2xySmFwVEFXUVBOTEctcEpRSWJXTXJuUWF4S3M4djNUOV9zMnhHVDBvM2p2UzA4bUxzNk1XN1p5RGR5SXZJR3IzMTlMOGd5SW9wei1obmhpQTk3a21CbG5FZGfSAXZBVV95cUxOMnVYZ09tX0JNYVlxLXBLQ3J1bUlhdTUxbXFEVGtKZ0c3U1FjSHpzdzQtOHV2eHFZQ2Rkcmp6U3NfQU1rblMyN0lUWldwaE1MSkJnY2YwN1hnS190NEdzcGZtMlBtejJCaGNnSEF1ckZLQk9fY0xR?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "CES 2027 앞두고 로봇주 강세…KH바텍 21% 급등[핫종목]",
+        "summary": "연말 CES를 앞두고 로봇 관련 주가 급등하고 있으며, KH바텍은 하루 만에 21% 상승했습니다. 투자자들의 로봇 기술에 대한 기대감이 크게 반영된 모습입니다.",
+        "term_title": "로봇주",
+        "term_desc": "로봇주는 자동화와 인공지능 기술을 기반으로 하는 기업들의 주식을 말합니다. 마치 공장에 로봇이 들어오면 생산성이 높아지는 것처럼, 관련 기업은 성장 잠재력이 큽니다.",
+        "invest_point": "단기 급등에 따른 추격 매수 위험을 경계하고, 기업의 실적과 기술 로드맵을 검토하세요. 장기적인 자동화 트렌드에 맞춰 포트폴리오에 일정 비중을 배분하는 것이 유리합니다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kNlZ2TnpodVRyOTZ2UHo0aUI5Tk1GNnBFX0lyWm5fV0pyc1lvNkFkeThXTzloNms5emp0bUlaNFVxSjUyd2pkZFNoanVnX2JpZEFzMDE0ZVNuX28?oc=5"
+      },
+      {
+        "category": "투자·산업",
+        "title": "[단독] \"AI칩 성능 확 높인다\"…삼전닉스 '3D 적층 메모리' 상용화 속도",
+        "summary": "삼성전닉스가 AI 칩용 3D 적층 메모리 상용화를 가속화하고 있어 성능 향상이 기대됩니다. 메모리 집적도가 높아지면서 AI 연산 효율이 크게 개선될 전망입니다.",
+        "term_title": "3D 적층 메모리",
+        "term_desc": "3D 적층 메모리는 칩을 수직으로 쌓아 저장 용량과 속도를 동시에 높이는 기술입니다. 마치 책장을 겹겹이 쌓아 책의 양을 늘리는 것과 비슷합니다.",
+        "invest_point": "AI와 데이터 센터 수요가 늘면서 해당 메모리 관련 기업에 긍정적인 흐름이 이어질 가능성이 높습니다. 기술 로드맵과 파트너십을 확인해 투자 타이밍을 잡아보세요.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB6SFNSTWJVSTVGOTJ5aGVGTDJqWmlBMVdmVkVmcG5wQjMtT2tqNmEzUWJkUkxKd2RudVdTdThQSnN6UWZrN3lVa3hZRnJSbi1MdXRWS1BGZHRjZw?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-28",
     "headline": "오늘 경제는 금리 상승과 기업심리 위축이 투자 분위기를 흔들고, AI 메모리 혁신이 새로운 기회를 만들고 있다",
     "items": [
