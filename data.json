@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-30",
+    "headline": "글로벌 금리 상승과 AI 규제로 시장 변동성 확대, 투자자는 섹터 리스크와 ETF 흐름에 주목",
+    "items": [
+      {
+        "category": "거시경제",
+        "title": "[채권/외환] 美 국채금리 연중 최고치 근접…달러, 유로 대비 22개월래 최고",
+        "summary": "미국 국채수익률이 연중 최고 수준에 근접하면서 달러가 유로 대비 22개월 만에 최고치를 기록했다. 이는 신흥시장 통화와 원화에 압력을 가하고 있다. 투자자들은 금리 상승에 따른 채권 가격 하락과 환율 변동성을 주시해야 한다.",
+        "term_title": "국채수익률",
+        "term_desc": "국채수익률은 정부가 발행한 채권에 붙는 이자율이다. 마치 정부에게 돈을 빌려주고 받는 이자와 같으며, 수익률이 오르면 채권 가격은 떨어진다.",
+        "invest_point": "수익률 상승은 채권 가격 하락과 달러 강세를 초래해 원화 약세와 수출기업 이익에 영향을 미친다. 금리 민감 섹터는 방어적으로 전환하거나 환헤지를 고려한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5hRHFvZlBQNF9QQkFkeFZYSkJ3Zkc4WU9lY3hlX1gtdjdHVVJrTEVwc2RwRU4zZUNWc3FzbDJLb25uUVRMWkZEM1NkR1ppellhYzRnek1jZTZuTnFM?oc=5"
+      },
+      {
+        "category": "거시경제",
+        "title": "[경제톡톡] 다사다난했던 2026년 경제…새해 전망은?",
+        "summary": "지난해는 인플레이션, 금리 인상, 공급망 충격 등으로 변동성이 컸다. 새해에는 성장률이 완만히 회복될 전망이지만 통화정책 긴축이 지속될 것으로 보인다. 투자자는 정책 흐름에 민감한 섹터를 조심해야 한다.",
+        "term_title": "통화정책 긴축",
+        "term_desc": "중앙은행이 물가 상승을 억제하기 위해 금리를 올리거나 유동성을 축소하는 조치다. 마치 스토브의 불을 낮춰 온도를 조절하는 것과 같다.",
+        "invest_point": "긴축 정책은 주식시장의 상승 모멘텀을 억제하고 채권 수익률을 끌어올린다. 방어적 주식과 금리 민감도가 낮은 업종을 검토하고 정책 발표 일정을 주시한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5nU3pobWdVNEo2dXRkaGluQkFKZ2VTOWdvYy1rN05jeUdndjBVQlRIUGZaRk42QXZFbHFfVkdtVnViOUpyYWJ3VkNrbUtfTm9aNkdKTFJVREptTkUyUW5ZTWFmX1l4cUQtVV9aQjhn?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "AI 규제·금리 상승에 일제 하락…반도체지수 1.94%↓ [뉴욕증시 브리핑]",
+        "summary": "미국의 AI 규제 강화와 금리 상승이 동시에 작용해 반도체 관련 주가가 2% 가까이 떨어졌다. 투자자들은 AI 기술에 대한 규제 리스크와 높은 자본비용을 우려하고 있다. 섹터 전반에 걸친 매도 압력이 확대되고 있다.",
+        "term_title": "AI 규제",
+        "term_desc": "AI 모델의 데이터 사용·학습에 제한을 두는 법·규제로, 마치 고속도로에 속도 제한을 걸어 차량이 급가속하지 못하게 하는 것과 같다.",
+        "invest_point": "AI 규제와 금리 상승은 반도체 기업의 성장 전망을 낮출 수 있다. 비AI 중심 칩 제조업체나 재무구조가 탄탄한 기업으로 포트폴리오를 다변화하는 것이 유리하다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBpczlTSHNXZ0t4OTdXblBSMDdnVmNMSERJWWVsaFpMY1lmYVpTZ2hSanJBcU13czJET0lpbFI0RmpCOXB3WjVnbWV5TFlPd2M1MG4zRTE4VWJuZw?oc=5"
+      },
+      {
+        "category": "투자/산업",
+        "title": "500조 시대 연 ETF 속사정은?…‘큰 놈, 알려진 놈만 산다’",
+        "summary": "한국 ETF 시장 규모가 500조 원을 넘어섰지만, 자산이 집중되는 것은 대형·인기 ETF에 국한된다. 소형·특화 ETF는 자금 유입이 제한돼 성장에 어려움을 겪고 있다. 투자자는 유동성이 높은 펀드에 주목해야 한다.",
+        "term_title": "ETF 순자산",
+        "term_desc": "ETF에 투자된 총 금액을 의미한다. 호수에 물이 모여 있는 양과 같으며, 규모가 클수록 거래가 활발하고 가격 변동이 적다.",
+        "invest_point": "대형 ETF는 매매가 원활해 진입·청산이 쉽지만, 자산 집중 위험이 있다. 포트폴리오 다변화를 원한다면 유동성이 충분한 대형 ETF를 기본으로, 차별화 전략은 신중히 검토한다.",
+        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2OWtheHNXUks4akJqLWQzZ2R3eXlCeU9DM1Q5QTJjWlpvYzg4SEdIOFdOUkVzZTgzV205d280OU5HVmFmUnlQSTE0cGpoc09mblVBNzhWYWR0NTQ?oc=5"
+      }
+    ]
+  },
+  {
     "date": "2026-12-29",
     "headline": "기업심리 위축과 원자재 변동, 로봇·AI칩 주가가 시장을 흔든다",
     "items": [
@@ -1214,48 +1256,6 @@
         "term_desc": "AI 인프라는 인공지능을 학습시키고 실행하기 위한 하드웨어(서버, 데이터센터)와 소프트웨어 기반 시설을 뜻한다. 마치 자동차를 달리기 위해 필요한 도로와 주유소, 정비소와 같은 필수 기반이라고 비유할 수 있다. 이 인프라가 잘 갖춰져야 AI 기술이 실제로 산업에 적용될 수 있다.",
         "invest_point": "대규모 AI 인프라 투자는 데이터센터, 전력, 냉각 시스템 등 관련 공급망 기업들의 수혜로 이어질 수 있다. AI 테마주 중 실질적인 매출 연결성이 있는 인프라 관련 기업에 주목할 필요가 있다.",
         "source_url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zb1V0UmNXZ1N6YVA3d0dNR0JoQnNPQ0VocXFnSEhWRkE2eEp0aUZKQnUtNUJsMmx5RnhsUzdnek9fZmJoY1hqQ1FYWXFWeEpJREMwcjhn?oc=5"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-30",
-    "headline": "증안펀드 긴급 투입으로 코스피 급등과 환율 안정, 그러나 체감 경기와 세제 개편은 여전히 혼조세",
-    "items": [
-      {
-        "category": "거시경제",
-        "title": "정부 증안펀드 긴급 납입, 코스피 6% 급등 및 매수 사이드카 발동",
-        "summary": "정부가 증시 안정을 위해 증안펀드를 긴급 납입하며 코스피가 6% 넘게 상승 마감했다. 급등세로 인해 매수 사이드카가 발동되는 이례적인 상황이 발생했다. 모건스탠리는 내년 코스피 목표치를 하향 조정하면서도 증안펀드의 구원 효과를 인정했다.",
-        "term_title": "사이드카(Sidecar)",
-        "term_desc": "주식 시장이 급등하거나 급락할 때, 거래를 잠시 중단하고 투자자들이 냉정하게 판단할 시간을 주는 제도입니다. 마치 자동차의 안전벨트처럼, 시장이 과열되거나 패닉에 빠질 때 충격을 완화하는 안전장치 역할을 합니다.",
-        "invest_point": "정부 개입으로 인한 단기 급등은 변동성 확대를 의미하므로, 추격 매수보다는 펀더멘털 확인이 필요합니다. 증안펀드 추가 납입 여부와 규모가 향후 시장 방향성을 결정할 핵심 변수입니다.",
-        "source_url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1SNjB2OVN0VU54R0RkamM5WkVobnpqZGpHRnVNZDA1RmFVTnV6VkZTU0Z1bG4xeWgwNGh0dng2bGlmTThaTzdOUXVFeDk3bHc4OTF3b2ZfTkZvZUs4SHc?oc=5"
-      },
-      {
-        "category": "거시경제",
-        "title": "월말 달러 매도세로 원·달러 환율 1,320원대 하락, 원화 강세",
-        "summary": "월말 달러 매도세와 증시 강세 영향으로 원·달러 환율이 13.1원 하락한 1,324.8원에 마감했다. 원/엔 환율은 19년 만에 최저치를 경신하며 원화 강세 흐름이 뚜렷해졌다. 이는 외국인 자금 유입 기대감과 함께 국내 자산 선호도가 높아지고 있음을 시사한다.",
-        "term_title": "원화 강세(KRW Appreciation)",
-        "term_desc": "원화가 달러나 엔화 등 다른 나라 화폐보다 가치가 올라가는 현상입니다. 비유하자면, 같은 1만 원으로 더 많은 외국 물건을 살 수 있게 된 것과 같습니다. 수출 기업에는 불리하지만, 수입 물가 안정과 외국인 투자 유입에는 유리합니다.",
-        "invest_point": "원화 강세는 외국인 자금의 국내 주식 및 채권 시장 유입을 촉진하는 긍정적 신호입니다. 다만, 수출 의존도가 높은 산업의 실적 악화 가능성을 함께 점검해야 합니다.",
-        "source_url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxbmNVZE5UamhDdzRGQkN2TjJrb0JxU3BsNWFqWWwxdWlKVmlCbmNOVFlQaVoyam0xTjJaVkdaZV9Rc2xyVjFFUHVvVEZpNEJTenBwUEZZZmt3TGRqeGRMa0FBaHFqSHp1OUNJRTVYRXpnc2N6?oc=5"
-      },
-      {
-        "category": "투자/산업",
-        "title": "저축은행 예금금리 4% 육박, 주식 불안에 예금으로 자금 이동",
-        "summary": "주식 시장의 높은 변동성으로 인해 투자자들이 안전자산인 예금으로 눈을 돌리고 있다. 저축은행의 예금금리가 평균 4%에 육박하며 은행 예금 대비 높은 수익률을 제공하고 있다. 이는 '주식은 무서워'라는 심리가 확산되며 리스크 오프(Risk-off) 현상이 나타남을 보여준다.",
-        "term_title": "리스크 오프(Risk-off)",
-        "term_desc": "투자자들이 위험한 자산(주식, 부동산 등)을 팔고 안전한 자산(채권, 예금, 현금 등)으로 자금을 옮기는 현상입니다. 마치 폭풍우가 오기 전에 배를 안전한 항구에 대는 것과 같습니다. 시장 불안이 커질수록 이 현상은 강해집니다.",
-        "invest_point": "고금리 예금은 단기 자금 운용의 대안이지만, 인플레이션을 고려한 실질 수익률을 확인해야 합니다. 주식 시장이 안정세를 찾을 때까지는 현금성 자산 비중을 유지하는 전략이 유효할 수 있습니다.",
-        "source_url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0zTlI1eG85LXQ3Z2VKUlBkZWdzWVhvNU5GcEdhRHJ0RFZDd29qZjk2OFp6VmVoUHI1WG80ZUpjeWp3ZzNpWUVibW9pSVV4bTVEWHZ1aEYxcmtLQdIBX0FVX3lxTE1JRDRydGR0dGp6UFFIcFNmZVlkOVl1NmEtTTRNQjJVTC15RlhPQ3RSbEJuWmZidW51T19XME1fb19xZUcwSG0yd3VPLU52bUJYcUQzR2RmS1BLMl8yUUFj?oc=5"
-      },
-      {
-        "category": "투자/산업",
-        "title": "재경위, 실거주 여부별 차등 적용하는 종부세 개편안 의결",
-        "summary": "국회 재경위는 실거주자와 비거주자를 구분하여 공제 한도를 차등 적용하는 종합부동산세 개편안을 의결했다. 실거주자는 14억 원, 비거주자는 12억 원의 공제 한도가 적용된다. 이는 다주택 보유자의 세부담을 강화하고 실수요자를 보호하려는 정책 기조를 반영한다.",
-        "term_title": "종부세(종합부동산세)",
-        "term_desc": "일정 금액 이상의 부동산을 가진 사람에게 부과하는 세금입니다. 재산세와 달리, 부동산의 시가총액이 높을수록 세율이 높아지는 누진세 구조입니다. 비유하자면, 가진 재산이 많을수록 더 많은 세금을 내는 '부자세'의 일종입니다.",
-        "invest_point": "종부세 개편은 부동산 시장의 수요 구조를 변화시킬 수 있어, 특히 다주택자 매물 출회와 실수요자 매수 심리에 영향을 미칩니다. 부동산 관련 ETF나 개별 종목 투자 시 세제 변경에 따른 밸류에이션 변화를 주시해야 합니다.",
-        "source_url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11VjRzeGIyNzdhSHVwRDZyVUVsUjZLMkZQMWtjbExnb2wyTV94ejZURjJFUXdScXlCUUp3a3VMZWRKNGRsSHJjM2pZeUZoWEI0YTR2eWdPTERKZGM?oc=5"
       }
     ]
   }
